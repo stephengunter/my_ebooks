@@ -1,0 +1,456 @@
+[
+   {
+      "title": "To reach an ______ result from the medication, you have to follow the doctor's instruction without fail.",
+      "options": [
+         {
+            "text": "optimal",
+            "isCorrect": true
+         },
+         {
+            "text": "exclusive",
+            "isCorrect": false
+         },
+         {
+            "text": "elevated",
+            "isCorrect": false
+         },
+         {
+            "text": "alternative",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>31. To reach an optimal result from the medication, you have to follow the doctor's instruction without fail.</b><br>（想讓藥物達到最佳效果，你必須確實遵守醫囑。）<ul><li><b>考點：</b><b>optimal</b>＝最佳的、最理想的。</li><li><b>線索：</b>follow the doctor's instruction（遵守醫囑）→ 最佳效果。</li><li><b>其他選項：</b>exclusive 獨家的；elevated 提高的；alternative 替代的。</li></ul><b>撇步</b><ul><li>「最佳效果」→ <b>optimal result / best result</b>。</li></ul></div>"
+   },
+   {
+      "title": "Your apartment looks shabby. A ______ is what it needs if you want to sell it for a better price.",
+      "options": [
+         {
+            "text": "renovation",
+            "isCorrect": true
+         },
+         {
+            "text": "malfunction",
+            "isCorrect": false
+         },
+         {
+            "text": "construction",
+            "isCorrect": false
+         },
+         {
+            "text": "detection",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>32. Your apartment looks shabby. A renovation is what it needs if you want to sell it for a better price.</b><br>（你的公寓看起來很破舊，想賣好價錢就得翻修。）<ul><li><b>考點：</b><b>renovation</b>＝翻修、整修。</li><li><b>線索：</b>looks shabby（看起來破舊）＋sell for a better price（賣好價錢）→ 翻修。</li><li><b>其他選項：</b>malfunction 故障；construction 建造；detection 偵測。</li></ul><b>撇步</b><ul><li>房屋「翻修」→ <b>renovation</b>（動詞 renovate）。</li></ul></div>"
+   },
+   {
+      "title": "That friends have meals together without talking to each other but playing with their own cell phone is a ______ often seen in modern society.",
+      "options": [
+         {
+            "text": "description",
+            "isCorrect": false
+         },
+         {
+            "text": "cosmopolitan",
+            "isCorrect": false
+         },
+         {
+            "text": "phenomenon",
+            "isCorrect": true
+         },
+         {
+            "text": "confrontation",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>33. ...is a phenomenon often seen in modern society.</b><br>（朋友一起吃飯卻不交談、各自玩手機，是現代社會常見的現象。）<ul><li><b>考點：</b><b>phenomenon</b>＝現象（複數 phenomena）。</li><li><b>線索：</b>often seen in modern society（現代社會常見）→ 現象。</li><li><b>其他選項：</b>description 描述；cosmopolitan  cosmopolitan 都會的（形容詞）；confrontation 對峙。</li></ul><b>撇步</b><ul><li>社會觀察句型：<b>a phenomenon (commonly) seen in...</b>。</li></ul></div>"
+   },
+   {
+      "title": "Large cities are usually overcrowded and dirty; ______, they tend to have high crime rates.",
+      "options": [
+         {
+            "text": "instead",
+            "isCorrect": false
+         },
+         {
+            "text": "nevertheless",
+            "isCorrect": false
+         },
+         {
+            "text": "in addition",
+            "isCorrect": true
+         },
+         {
+            "text": "for example",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>34. Large cities are usually overcrowded and dirty; in addition, they tend to have high crime rates.</b><br>（大城市通常擁擠又髒亂；此外，犯罪率往往也高。）<ul><li><b>考點：</b><b>in addition</b>＝此外（補充同向資訊）。</li><li><b>線索：</b>前句講缺點（擁擠、髒亂），後句再補一個缺點（犯罪率高）→ 遞加。</li><li><b>其他選項：</b>instead 反而（轉折）；nevertheless 然而（讓步）；for example 例如（舉例）。</li></ul><b>撇步</b><ul><li>「<b>同向補充</b>」→ in addition / moreover / furthermore。</li></ul></div>"
+   },
+   {
+      "title": "He is a(n) ______ popular and successful singer who has won four Grammy awards.",
+      "options": [
+         {
+            "text": "ignorantly",
+            "isCorrect": false
+         },
+         {
+            "text": "meticulously",
+            "isCorrect": false
+         },
+         {
+            "text": "prosperously",
+            "isCorrect": false
+         },
+         {
+            "text": "overwhelmingly",
+            "isCorrect": true
+         }
+      ],
+      "hint": "<div><b>35. He is an overwhelmingly popular and successful singer who has won four Grammy awards.</b><br>（他是一位壓倒性受歡迎且非常成功的歌手，拿過四座葛萊美獎。）<ul><li><b>考點：</b><b>overwhelmingly</b>＝壓倒性地、極其（修飾形容詞）。</li><li><b>線索：</b>popular and successful（受歡迎又成功）＋four Grammy awards（四座葛萊美）→ 程度極高。</li><li><b>其他選項：</b>ignorantly 無知地；meticulously 一絲不苟地；prosperously 繁榮地（三者皆不修飾 popular 的程度）。</li></ul><b>撇步</b><ul><li>程度副詞：<b>overwhelmingly / extremely / incredibly</b> + adj.。</li></ul></div>"
+   },
+   {
+      "title": "Because the topic of business is so broad, it's helpful to ______ in on one aspect: management.",
+      "options": [
+         {
+            "text": "fix",
+            "isCorrect": false
+         },
+         {
+            "text": "zero",
+            "isCorrect": false
+         },
+         {
+            "text": "focus",
+            "isCorrect": true
+         },
+         {
+            "text": "zip",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>36. ...it's helpful to focus in on one aspect: management.</b><br>（因為商業的範圍太廣，聚焦在其中一個面向——管理——會有幫助。）<ul><li><b>考點：</b><b>focus in on</b>＝聚焦於（口語用法，等於 focus on）。</li><li><b>線索：</b>one aspect（一個面向）→ 聚焦。</li><li><b>其他選項：</b>fix 修理；zero 歸零（zero in on 也有「聚焦」義，但此處已有 in on，慣用語是 focus in on）；zip 拉上拉鍊。</li></ul><b>撇步</b><ul><li><b>focus in on / zero in on</b> 都可表聚焦，但此題空格後已有「in on」，故選 focus。</li></ul></div>"
+   },
+   {
+      "title": "Many farmers tend to be more ______ in their crop range and include exotic fruit and vegetables.",
+      "options": [
+         {
+            "text": "rigid",
+            "isCorrect": false
+         },
+         {
+            "text": "diverse",
+            "isCorrect": false
+         },
+         {
+            "text": "suspicious",
+            "isCorrect": false
+         },
+         {
+            "text": "conservative",
+            "isCorrect": true
+         }
+      ],
+      "hint": "<div><b>37. Many farmers tend to be more conservative in their crop range and include exotic fruit and vegetables.</b><br>（許多農民在作物種類上傾向較保守，只種植外來的蔬果。）<ul><li><b>考點：</b><b>conservative</b>＝保守的、不願冒險的。</li><li><b>線索：</b>tend to be more ___（傾向更……）＋include exotic fruit（只種特定蔬果）→ 保守。</li><li><b>其他選項：</b>rigid 僵硬的（語氣更強）；diverse 多樣的（與「保守」相反）；suspicious 懷疑的。</li></ul><b>撇步</b><ul><li>注意「<b>diverse</b>」與句意相反，是最大干擾項。</li></ul></div>"
+   },
+   {
+      "title": "In some African countries, scarring is considered a rite of ______, symbolizing a child turning into an adult.",
+      "options": [
+         {
+            "text": "anniversary",
+            "isCorrect": false
+         },
+         {
+            "text": "passage",
+            "isCorrect": true
+         },
+         {
+            "text": "compassion",
+            "isCorrect": false
+         },
+         {
+            "text": "regression",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>38. ...scarring is considered a rite of passage, symbolizing a child turning into an adult.</b><br>（在某些非洲國家，割疤被視為成年禮，象徵孩子轉變為成人。）<ul><li><b>考點：</b><b>rite of passage</b>＝通過儀式、成年禮。</li><li><b>線索：</b>a child turning into an adult（孩子變成成人）→ 成年禮。</li><li><b>其他選項：</b>anniversary 週年；compassion 同情；regression 倒退。</li></ul><b>撇步</b><ul><li><b>rite of passage</b> 是人類學固定術語。</li></ul></div>"
+   },
+   {
+      "title": "Rio de Janeiro, the capital city of Brazil, is a ______ city full of life and energy.",
+      "options": [
+         {
+            "text": "capable",
+            "isCorrect": false
+         },
+         {
+            "text": "desolate",
+            "isCorrect": false
+         },
+         {
+            "text": "barren",
+            "isCorrect": false
+         },
+         {
+            "text": "vibrant",
+            "isCorrect": true
+         }
+      ],
+      "hint": "<div><b>39. ...is a vibrant city full of life and energy.</b><br>（里約熱內盧是座充滿生機與活力的城市。）<ul><li><b>考點：</b><b>vibrant</b>＝充滿活力的、生氣蓬勃的。</li><li><b>線索：</b>full of life and energy（充滿生機與活力）→ 活力。</li><li><b>其他選項：</b>capable 有能力的；desolate 荒涼的；barren 貧瘠的（皆與文意相反）。</li></ul><b>撇步</b><ul><li>城市形容詞：<b>vibrant / bustling / lively</b>。</li></ul></div>"
+   },
+   {
+      "title": "David got Type A influenza last week. After resting and taking medicine for a week, he should be back ______ in no time.",
+      "options": [
+         {
+            "text": "on hand",
+            "isCorrect": false
+         },
+         {
+            "text": "on his feet",
+            "isCorrect": true
+         },
+         {
+            "text": "under the weather",
+            "isCorrect": false
+         },
+         {
+            "text": "with conscience",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>40. ...he should be back on his feet in no time.</b><br>（休息吃藥一週後，他應該很快就能恢復健康。）<ul><li><b>考點：</b><b>be back on one's feet</b>＝（病後）恢復健康、重新站起來。</li><li><b>線索：</b>got influenza（得了流感）＋after resting（休息後）→ 康復。</li><li><b>其他選項：</b>on hand 在手邊、待命；under the weather 身體不適（反義）；with conscience 憑良心。</li></ul><b>撇步</b><ul><li>生病主題：<b>under the weather（不舒服）↔ back on one's feet（康復）</b>。</li></ul></div>"
+   },
+   {
+      "title": "<div> As birds awaken the early risers at dawn on the farm, one person is already up; in fact, he hasn't even been to bed. Sixty-four-year-old Thai Ngoc, from central Quang Nam province in Vietnam, claims that he has not slept for 33 years! “My insomnia started many years ago after I got a fever. I have tried sleeping pills and Vietnamese traditional medicine, but nothing helps, not even to get me to sleep for a few minutes,” said Ngoc. But amazingly, despite 11,700 <u>&nbsp;&nbsp; 41 &nbsp;&nbsp;</u> sleepless nights since then, he has never once been sick. “Fortunately, the insomnia doesn't seem to have had a negative <u>&nbsp;&nbsp; 42 &nbsp;&nbsp;</u> on my health. I still feel healthy and can farm like other men. I even carry two 50-kilogram bags of fertilizer for four kilometers every day.” <u>&nbsp;&nbsp; 43 &nbsp;&nbsp;</u> his wife, when Ngoc went for a medical checkup recently, his doctor said he was in perfect health except for a minor <u>&nbsp;&nbsp; 44 &nbsp;&nbsp;</u> in liver function. Ngoc lives with his six children on his farm at the foot of a mountain. He spends the day farming and taking care of his pigs and chickens, and at night he often does extra farm work or guards his farm to prevent theft. His neighbor Vu said that Ngoc volunteered to help beat a drum during the night and guard the house for the relatives of the dead during <u>&nbsp;&nbsp; 45 &nbsp;&nbsp;</u> ceremonies so that they could take a nap. Vu also said that when the villagers were planting sugar cane, several people asked Ngoc to be their “alarm clock” and wake them up early in the morning to go to work as he was up anyway. </div>",
+      "options": [],
+      "hint": "",
+      "subItems": [
+         {
+            "title": "41",
+            "options": [
+               {
+                  "text": "contestant",
+                  "isCorrect": false
+               },
+               {
+                  "text": "contingent",
+                  "isCorrect": false
+               },
+               {
+                  "text": "consecutive",
+                  "isCorrect": true
+               },
+               {
+                  "text": "converging",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>41. ...despite 11,700 consecutive sleepless nights since then...</b><br>（此後算來，儘管已連續一萬一千七百個失眠的夜晚……）<ul><li><b>考點：</b><b>consecutive</b>＝連續不斷的。</li><li><b>線索：</b>33年（33×365≈12,045）對應 11,700 個夜晚 → 連續。</li><li><b>其他選項：</b>contestant 參賽者；contingent 分遣隊、視情況而定的；converging 匯聚的（皆為拼字相近的干擾項）。</li></ul><b>撇步</b><ul><li><b>consecutive days / nights</b>（連續數日／夜）是固定搭配。</li></ul></div>"
+         },
+         {
+            "title": "42",
+            "options": [
+               {
+                  "text": "image",
+                  "isCorrect": false
+               },
+               {
+                  "text": "impact",
+                  "isCorrect": true
+               },
+               {
+                  "text": "imprint",
+                  "isCorrect": false
+               },
+               {
+                  "text": "impression",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>42. ...the insomnia doesn't seem to have had a negative impact on my health.</b><br>（失眠似乎對我的健康沒有負面影響。）<ul><li><b>考點：</b><b>have an impact on</b>＝對……有影響。</li><li><b>線索：</b>negative ___ on my health（對健康的負面……）→ 影響。</li><li><b>其他選項：</b>image 形象；imprint 印記（make an imprint on）；impression 印象（make an impression on）。</li></ul><b>撇步</b><ul><li>「對……的影響」→ <b>impact / effect on</b>。</li></ul></div>"
+         },
+         {
+            "title": "43",
+            "options": [
+               {
+                  "text": "According to",
+                  "isCorrect": true
+               },
+               {
+                  "text": "Because of",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Due to",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Except for",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>43. According to his wife, when Ngoc went for a medical checkup recently...</b><br>（據他妻子說，Ngoc 最近去做健康檢查時……）<ul><li><b>考點：</b><b>According to</b>＝根據（某人的說法）。</li><li><b>線索：</b>his wife（妻子）＋後面敘述醫師的說法 → 消息來源。</li><li><b>其他選項：</b>Because of／Due to 表原因（後面需接名詞，且語意不通）；Except for 除了。</li></ul><b>撇步</b><ul><li>「據某某人說」→ <b>According to sb.</b>。</li></ul></div>"
+         },
+         {
+            "title": "44",
+            "options": [
+               {
+                  "text": "fault",
+                  "isCorrect": false
+               },
+               {
+                  "text": "tone",
+                  "isCorrect": false
+               },
+               {
+                  "text": "decline",
+                  "isCorrect": true
+               },
+               {
+                  "text": "mistake",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>44. ...his doctor said he was in perfect health except for a minor decline in liver function.</b><br>（醫師說他健康狀況極佳，只是肝功能略微衰退。）<ul><li><b>考點：</b><b>decline</b>＝衰退、下降（a decline in function）。</li><li><b>線索：</b>liver function（肝功能）＋minor（輕微）→ 衰退。</li><li><b>其他選項：</b>fault 過失；tone 語調；mistake 錯誤（皆不與 function 搭配）。</li></ul><b>撇步</b><ul><li>功能、記憶力、健康「衰退」→ <b>decline in</b>。</li></ul></div>"
+         },
+         {
+            "title": "45",
+            "options": [
+               {
+                  "text": "funeral",
+                  "isCorrect": true
+               },
+               {
+                  "text": "wedding",
+                  "isCorrect": false
+               },
+               {
+                  "text": "baptism",
+                  "isCorrect": false
+               },
+               {
+                  "text": "opening",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>45. ...guard the house for the relatives of the dead during funeral ceremonies...</b><br>（在葬禮期間為死者的家屬守夜……）<ul><li><b>考點：</b><b>funeral</b>＝葬禮。</li><li><b>線索：</b>the dead（死者）＋their relatives（家屬）→ 葬禮。</li><li><b>其他選項：</b>wedding 婚禮；baptism 洗禮；opening 開幕（皆與「死者」矛盾）。</li></ul><b>撇步</b><ul><li>the dead 是最直接的線索。</li></ul></div>"
+         }
+      ]
+   },
+   {
+      "title": "<div> One of the fastest growing industries around the globe is the creative and cultural industries. The industries basically combine arts, culture, business and technology. In Europe, the United Kingdom owns the hugest amount of creative sectors owing to the active and effective promotion of the government. With its excellent track record, the UK is regarded as a pioneer and a world leader in sustaining the development of creative and cultural industries. According to the UK's definition, the creative and cultural industries generally refer to those industries that rely on original creativity, expertise and talent and have the capacity to generate wealth and jobs by means of the advancement of intellectual property. In total, there are thirteen sectors that can be seen as belonging to the creative and cultural industries, including advertising, architecture, the art and antiques market, crafts, design, designer fashion, film, interactive leisure software, music, the performing arts, publishing, software, and television and radio. Later definition of the industries has also added the aspects of enhancing social inclusion, cultural diversity and human development to the initial one.<br><br>In comparison with other countries such as the UK, Hong Kong, Australia and New Zealand, Taiwan still has space for the development of the creative and cultural industries. Although not necessarily coming in large number, three of the most prosperous cases in Taiwan include Liuli Gongfang, Seagull Group, and PiLi International. Liuli Gongfang emerged as a small enterprise and then became one of the world's leading glassware makers. The Seagull Group has an internationally renowned brand, “Fran,” because of its successful promotion strategies. PiLi International with its incorporation of multimedia has remarkably converted itself from a traditional puppet theatre troupe into a modern and flourishing venture. While still adhering to the original puppet show philosophy, PiLi has in effect woven the modern and contemporary culture into the puppet show tradition so nicely that it has become a great success in the creative industry. The innovative commercialization of traditional culture has received much admiration as well as an excellent model for related industries to imitate. In 2002, PiLi was also certified by the Government Information Office as part of an “important emerging industry,” recognizing its significant role in the creative and cultural industries. With the rapid emergence of these industries, both the government and the people in Taiwan have also paid much attention to the growth of these industries. </div>",
+      "options": [],
+      "hint": "",
+      "subItems": [
+         {
+            "title": "46. What is the rhetorical mode employed in this passage?",
+            "options": [
+               {
+                  "text": "Exposition",
+                  "isCorrect": true
+               },
+               {
+                  "text": "Narration",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Persuasion",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Classification",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ Exposition.</b><br>（本文採用的修辭／寫作模式是？→ 說明文。）<ul><li><b>考點：</b>英文寫作模式（rhetorical mode）。</li><li><b>解析：</b>全文在<b>說明</b>「創意與文化產業」的定義、範圍、英國的經驗與台灣的案例，屬<b>說明文（exposition）</b>。</li><li><b>其他選項：</b>Narration 敘事（說故事）；Persuasion 議論（說服）；Classification 分類——雖然文中列舉13個行業，但整體目的在說明該產業，不是純粹分類。</li></ul><b>撇步</b><ul><li>「定義＋舉例＋說明現況」＝<b>exposition</b>。</li></ul></div>"
+         },
+         {
+            "title": "47. Which following definition of the creative and cultural industries corresponds closely to the UK's version?",
+            "options": [
+               {
+                  "text": "They involve an imitation of knowledge and skills in order to open up possibilities for trades and businesses.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "They require originality, skill and talent that can create jobs and generate revenues with the activation of intellectual property.",
+                  "isCorrect": true
+               },
+               {
+                  "text": "They entail creativity and culture that inspire individual talent and skills to develop social welfare.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "They use intellectual property to protect personal knowledge and skills in order to gain profits in the market.",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ They require originality, skill and talent that can create jobs and generate revenues with the activation of intellectual property.</b><br>（需要原創性、技能與才能，並透過智慧財產的運用創造就業與收入。）<ul><li><b>定位：</b>第一段「those industries that rely on <b>original creativity, expertise and talent</b> and have the capacity to <b>generate wealth and jobs</b> by means of the <b>advancement of intellectual property</b>.」</li><li><b>其他選項：</b>(A)「imitation（模仿）」與「原創」相反；(C)「social welfare」非定義要素；(D)只強調保護，未及「創造就業與財富」。</li></ul><b>撇步</b><ul><li>定義題找<b>三個要素</b>：originality、jobs/wealth、intellectual property。</li></ul></div>"
+         },
+         {
+            "title": "48. Which sector listed below is part of the creative and cultural industries?",
+            "options": [
+               {
+                  "text": "Transportation",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Manufacturing",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Web Services",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Video Games",
+                  "isCorrect": true
+               }
+            ],
+            "hint": "<div><b>→ Video Games.</b><br>（下列何者屬創意與文化產業？→ 電子遊戲。）<ul><li><b>定位：</b>第一段列舉十三個行業，包括「<b>interactive leisure software</b>（互動休閒軟體）」、「software」——電子遊戲正屬此類。</li><li><b>其他選項：</b>Transportation 運輸、Manufacturing 製造皆為傳統產業；Web Services 未在列舉清單中。</li></ul><b>撇步</b><ul><li>用<b>「interactive leisure software」</b>對應 video games。</li></ul></div>"
+         },
+         {
+            "title": "49. What is the secret lying behind the successful story of PiLi International?",
+            "options": [
+               {
+                  "text": "Its outstanding performance of the traditional puppet shows.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Its innovative adaptation of the puppets as main characters in a film.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Its notable merchandising of the puppets into popular culture figures.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Its productive integration of the old and the new into the puppet shows.",
+                  "isCorrect": true
+               }
+            ],
+            "hint": "<div><b>→ Its productive integration of the old and the new into the puppet shows.</b><br>（把傳統與現代成功融入布袋戲，是 PiLi 成功的關鍵。）<ul><li><b>定位：</b>第二段「While still <b>adhering to the original puppet show philosophy</b>, PiLi has in effect <b>woven the modern and contemporary culture into the puppet show tradition</b> so nicely that it has become a great success...」</li><li><b>其他選項：</b>(A)只強調傳統表演；(B)拍成電影（未提）；(C)周邊商品（未提）。</li></ul><b>撇步</b><ul><li>「<b>old + new 的融合</b>」是該段的關鍵句。</li></ul></div>"
+         },
+         {
+            "title": "50. In which aspect does PiLi International set a good example for other industries to look up to?",
+            "options": [
+               {
+                  "text": "Its successful implementation of promotion strategies.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Its cutting-edge conversion of the traditional puppet shows.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Its profitable marketing of the traditional puppet shows.",
+                  "isCorrect": true
+               },
+               {
+                  "text": "Its wise utilization of contemporary cultural asset.",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ Its profitable marketing of the traditional puppet shows.</b><br>（PiLi 樹立的典範是：把傳統布袋戲成功商業化、創造利潤。）<ul><li><b>定位：</b>「The <b>innovative commercialization of traditional culture</b> has received much admiration as well as an <b>excellent model for related industries to imitate</b>.」</li><li><b>推論：</b>被推崇為「典範」的是<b>傳統文化的商業化</b>，即 (C)。</li><li><b>其他選項：</b>(A)推廣策略是 Seagull Group 的強項；(B)(D)只描述轉型手法，未扣住「成為其他產業典範」的商業化意涵。</li></ul><b>撇步</b><ul><li>看到「model for industries to imitate」就找前一句的<b>commercialization</b>。</li></ul></div>"
+         }
+      ]
+   }
+]

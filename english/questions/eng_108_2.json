@@ -1,0 +1,463 @@
+[
+   {
+      "title": "This company has been ______. It makes products ranging from aircraft engines to insurance, medical technology and plastics.",
+      "options": [
+         {
+            "text": "diversified",
+            "isCorrect": true
+         },
+         {
+            "text": "shortened",
+            "isCorrect": false
+         },
+         {
+            "text": "summoned",
+            "isCorrect": false
+         },
+         {
+            "text": "vaporized",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>31. This company has been diversified. It makes products ranging from aircraft engines to insurance, medical technology and plastics.</b><br>（這家公司已多元化經營，產品從飛機引擎到保險、醫療科技與塑膠都有。）<ul><li><b>考點：</b><b>diversified</b>＝多元化的（動詞 diversify）。</li><li><b>線索：</b>ranging from... to...（從……到……）多種產品 → 多元化。</li><li><b>其他選項：</b>shortened 縮短；summoned 傳喚；vaporized 汽化。</li></ul><b>撇步</b><ul><li>「多角化經營」→ <b>diversified business</b>。</li></ul></div>"
+   },
+   {
+      "title": "The mortgage market has been in the ______ since the financial crisis crippled the banking industry last year.",
+      "options": [
+         {
+            "text": "excursion",
+            "isCorrect": false
+         },
+         {
+            "text": "celebrity",
+            "isCorrect": false
+         },
+         {
+            "text": "doldrums",
+            "isCorrect": true
+         },
+         {
+            "text": "incidence",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>32. The mortgage market has been in the doldrums since the financial crisis...</b><br>（自去年金融危機重創銀行業以來，房貸市場一直處於低迷狀態。）<ul><li><b>考點：</b><b>in the doldrums</b>＝處於低迷、不景氣。</li><li><b>線索：</b>financial crisis（金融危機）＋crippled the banking industry（重創銀行業）→ 低迷。</li><li><b>其他選項：</b>excursion 遠足；celebrity 名人；incidence 發生率。</li></ul><b>撇步</b><ul><li>經濟「不景氣」的慣用語：<b>in the doldrums / in a slump</b>。</li></ul></div>"
+   },
+   {
+      "title": "There was so much ______ in the streets that travel was slow.",
+      "options": [
+         {
+            "text": "compression",
+            "isCorrect": false
+         },
+         {
+            "text": "combustion",
+            "isCorrect": false
+         },
+         {
+            "text": "congestion",
+            "isCorrect": true
+         },
+         {
+            "text": "confiscation",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>33. There was so much congestion in the streets that travel was slow.</b><br>（街上太壅塞，所以行進緩慢。）<ul><li><b>考點：</b><b>congestion</b>＝壅塞（traffic congestion）。</li><li><b>線索：</b>streets（街道）＋travel was slow（行進緩慢）→ 壅塞。</li><li><b>其他選項：</b>compression 壓縮；combustion 燃燒；confiscation 沒收。</li></ul><b>撇步</b><ul><li>交通「壅塞」→ <b>traffic congestion</b>。</li></ul></div>"
+   },
+   {
+      "title": "This coffee is too strong. Please ______ it by adding some water.",
+      "options": [
+         {
+            "text": "digest",
+            "isCorrect": false
+         },
+         {
+            "text": "dilute",
+            "isCorrect": true
+         },
+         {
+            "text": "revise",
+            "isCorrect": false
+         },
+         {
+            "text": "pacify",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>34. This coffee is too strong. Please dilute it by adding some water.</b><br>（這咖啡太濃了，請加點水稀釋。）<ul><li><b>考點：</b><b>dilute</b>＝稀釋、沖淡。</li><li><b>線索：</b>too strong（太濃）＋adding some water（加水）→ 稀釋。</li><li><b>其他選項：</b>digest 消化；revise 修改；pacify 安撫。</li></ul><b>撇步</b><ul><li>「加水變淡」→ <b>dilute</b>。</li></ul></div>"
+   },
+   {
+      "title": "Using a(n) ______ thermal ice storage system, the device keeps cool with the equivalent of 13,000 tons of ice.",
+      "options": [
+         {
+            "text": "naive",
+            "isCorrect": false
+         },
+         {
+            "text": "innovative",
+            "isCorrect": true
+         },
+         {
+            "text": "retarded",
+            "isCorrect": false
+         },
+         {
+            "text": "romantic",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>35. Using an innovative thermal ice storage system, the device keeps cool with the equivalent of 13,000 tons of ice.</b><br>（這裝置採用創新的冰蓄冷系統，以相當於一萬三千噸冰的冷能維持低溫。）<ul><li><b>考點：</b><b>innovative</b>＝創新的。</li><li><b>線索：</b>thermal ice storage system（冰蓄冷系統）＋13,000 tons of ice → 技術創新。</li><li><b>其他選項：</b>naive 天真的；retarded 遲緩的；romantic 浪漫的。</li></ul><b>撇步</b><ul><li>科技裝置 → <b>innovative / advanced</b>。</li></ul></div>"
+   },
+   {
+      "title": "A recent study found that a positive attitude towards learning in early grades is ______ to success.",
+      "options": [
+         {
+            "text": "anxious",
+            "isCorrect": false
+         },
+         {
+            "text": "crucial",
+            "isCorrect": true
+         },
+         {
+            "text": "insecure",
+            "isCorrect": false
+         },
+         {
+            "text": "overestimated",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>36. A recent study found that a positive attitude towards learning in early grades is crucial to success.</b><br>（近期研究發現，低年級時對學習的正向態度對成功至關重要。）<ul><li><b>考點：</b><b>be crucial to</b>＝對……至關重要。</li><li><b>線索：</b>positive attitude（正向態度）＋success（成功）→ 關鍵。</li><li><b>其他選項：</b>anxious 焦慮的；insecure 不安全的；overestimated 被高估的。</li></ul><b>撇步</b><ul><li><b>crucial / essential / vital to</b> 是固定搭配。</li></ul></div>"
+   },
+   {
+      "title": "<div> Is bedtime just a time for dreaming? Do our brains turn off for the night? What if I told you that scientists recently discovered that our brains may be just as busy at night as they are during the day? <u>&nbsp;&nbsp; 37 &nbsp;&nbsp;</u> Researchers at the University of Rochester found that the brain may be busy cleaning house -- cleaning out harmful waste materials.<br><br>As with many studies, the researchers turned to mice for help. They studied mice that had colored dye injected into their brains. They observed the mice brains as they slept and when they were awake. The researchers say they saw that the brains of sleeping mice were hard at work. Dr. Maiken Nedergaard led the study. <u>&nbsp;&nbsp; 38 &nbsp;&nbsp;</u> It seems they have daytime jobs. Later they “moonlight” at a nighttime job. “Moonlighting” is working a nighttime job in addition to a day job. And this study says that is what our brains seem to be doing — working an extra job at night without additional pay for overtime. Whereas during sleep, they work very, very hard at removing all the waste that builds up when we are awake.<br><br>“When we are awake, the brain cells are working very hard at processing all the information about our surroundings. The researchers say that the waste material includes poisons, or toxins, responsible for brain disorders such as Alzheimer's disease. It is not just beauty sleep. The brain needs us to sleep so it can get to work. <u>&nbsp;&nbsp; 39 &nbsp;&nbsp;</u> This shrinking permits waste to be removed more effectively.<br><br>Dr. Nedergaard says these toxins end up in the liver. There, they are broken down and then removed from the body. “So our study suggests that we need to sleep because we have a macroscopic cleaning system that removes many of the toxic waste products from the brain.”<br><br>The brain's cleaning system could only be studied with new imaging technologies. The test animal must be alive in order for this brain process may be seen as it happens. Dr. Nedergaard says the next step is to look for the process in human brains. <u>&nbsp;&nbsp; 40 &nbsp;&nbsp;</u> The research may also one day lead to treatments to prevent or help fight neurological disorders. </div>",
+      "options": [],
+      "hint": "",
+      "subItems": [
+         {
+            "title": "37",
+            "options": [
+               {
+                  "text": "They also found that during sleep, the brain's cells shrink, or become smaller.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "While we sleep, our brains are doing much more than getting ready for the next day.",
+                  "isCorrect": true
+               },
+               {
+                  "text": "She said the results demonstrate just how important sleep is to health and fighting disease.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "The brain expert says our brains perform two very different jobs.",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>37. → While we sleep, our brains are doing much more than getting ready for the next day.</b><br>（我們睡覺時，大腦做的事遠不只是為隔天做準備。）<ul><li><b>定位：</b>前句「our brains may be just as busy at night as they are during the day?」；後句「Researchers... found that the brain may be busy <b>cleaning house</b>」→ 空格應總括「夜間大腦仍忙碌」。</li><li><b>其他選項：</b>cells shrink（屬39）、She said（屬40）、two jobs（屬38）。</li></ul><b>撇步</b><ul><li>空格後接「Researchers found...」→ 前面應是<b>概括性的主題句</b>。</li></ul></div>"
+         },
+         {
+            "title": "38",
+            "options": [
+               {
+                  "text": "They also found that during sleep, the brain's cells shrink, or become smaller.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "While we sleep, our brains are doing much more than getting ready for the next day.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "She said the results demonstrate just how important sleep is to health and fighting disease.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "The brain expert says our brains perform two very different jobs.",
+                  "isCorrect": true
+               }
+            ],
+            "hint": "<div><b>38. → The brain expert says our brains perform two very different jobs.</b><br>（這位腦科專家說，我們的大腦執行兩種非常不同的工作。）<ul><li><b>定位：</b>後句「It seems they have <b>daytime jobs</b>. Later they 'moonlight' at a <b>nighttime job</b>.」→ 空格必須先提出「兩種工作」。</li><li><b>其他選項：</b>cells shrink（39）、much more than getting ready（37）、She said（40）。</li></ul><b>撇步</b><ul><li>後句出現 daytime／nighttime 對比 → 前面是「<b>two very different jobs</b>」。</li></ul></div>"
+         },
+         {
+            "title": "39",
+            "options": [
+               {
+                  "text": "They also found that during sleep, the brain's cells shrink, or become smaller.",
+                  "isCorrect": true
+               },
+               {
+                  "text": "While we sleep, our brains are doing much more than getting ready for the next day.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "She said the results demonstrate just how important sleep is to health and fighting disease.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "The brain expert says our brains perform two very different jobs.",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>39. → They also found that during sleep, the brain's cells shrink, or become smaller.</b><br>（他們還發現，睡眠期間腦細胞會縮小。）<ul><li><b>定位：</b>後句「<b>This shrinking</b> permits waste to be removed more effectively.」——「This shrinking」直接回指空格中的 cells shrink。</li><li><b>其他選項：</b>缺「shrink」就無法銜接後句。</li></ul><b>撇步</b><ul><li>代名詞線索：<b>This shrinking</b> → 前句必出現 shrink。</li></ul></div>"
+         },
+         {
+            "title": "40",
+            "options": [
+               {
+                  "text": "They also found that during sleep, the brain's cells shrink, or become smaller.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "While we sleep, our brains are doing much more than getting ready for the next day.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "She said the results demonstrate just how important sleep is to health and fighting disease.",
+                  "isCorrect": true
+               },
+               {
+                  "text": "The brain expert says our brains perform two very different jobs.",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>40. → She said the results demonstrate just how important sleep is to health and fighting disease.</b><br>（她說這些結果顯示睡眠對健康與對抗疾病有多重要。）<ul><li><b>定位：</b>前句「Dr. Nedergaard says the next step is to look for the process in human brains.」；後句「The research may also one day lead to treatments to prevent or help fight neurological disorders.」→ 空格應承接 Nedergaard 的評論並帶出「疾病」。</li><li><b>其他選項：</b>其餘三項已在37–39用過。</li></ul><b>撇步</b><ul><li>「She said」呼應前句的 Dr. Nedergaard；後句的 treatments 呼應 disease。</li></ul></div>"
+         }
+      ]
+   },
+   {
+      "title": "<div> It is believed that the color choices you make reflect a deeper meaning about your personality traits. For example, introverts and extroverts are likely to choose different colors – blue and red respectively. The colors you choose to wear might also say something about how you are feeling that day. Some days you may feel like wearing something lighter, something red, or something blue. These choices are often a reflection of how you are feeling at the moment. Additionally, wearing certain colors may cause you to react differently to certain situations.<br><br>The research also shows there may be a link between car color and serious injuries as a result of car accidents. From a safe perspective, it is recommended to choose expansive color with bright colors rather than contractive color with dark colors. Cars in light colors make lighter and cleaner impression than those in other colors. The study in Australia identified a clear statistically significant relationship between vehicle color and crash risk. Compared to white vehicles, a number of colors, generally those lower on the visibility index, were associated with higher crash risk. The association between vehicle color and crash risk was strongest during daylight hours. The analysis results also suggested that vehicle color has an association with crash severity with lower visibility colors having higher risks of more severe crashes, although environmental factors can also modify the relationship between vehicle color and crash risk. Further work is required to quantify this. </div>",
+      "options": [],
+      "hint": "",
+      "subItems": [
+         {
+            "title": "41. Which of the following is NOT mentioned in the passage?",
+            "options": [
+               {
+                  "text": "Colors can expand your personality.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Colors can reveal your feeling.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Colors can change your mood.",
+                  "isCorrect": true
+               },
+               {
+                  "text": "Colors can cause you to react differently.",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ Colors can change your mood.</b><br>（下列何者<b>未</b>在文中提及？→ 顏色能「改變」你的情緒。）<ul><li><b>定位：</b>第一段提到顏色<b>反映</b>個性（reflect personality traits）、<b>反映</b>當天心情（reflection of how you are feeling）、會讓你對情境有不同<b>反應</b>（cause you to react differently）。</li><li><b>陷阱：</b>文中說顏色是心情的「反映（reflection）」，不是「改變（change）」心情，兩者因果方向相反。</li></ul><b>撇步</b><ul><li>注意 <b>reflection（反映）vs change（改變）</b>的方向差別。</li></ul></div>"
+         },
+         {
+            "title": "42. Which of the following is considered as low on the visibility index?",
+            "options": [
+               {
+                  "text": "Expansive colors",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Contractive colors",
+                  "isCorrect": true
+               },
+               {
+                  "text": "Light colors",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Transparent colors",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ Contractive colors.</b><br>（下列何者被視為能見度指數較低？→ 收縮色（暗色系）。）<ul><li><b>定位：</b>第二段「it is recommended to choose <b>expansive color with bright colors</b> rather than <b>contractive color with dark colors</b>」＋「a number of colors, generally those <b>lower on the visibility index</b>, were associated with higher crash risk」。</li><li><b>推論：</b>與明亮、擴張色相對的是暗色＝收縮色，正對應能見度較低者。</li></ul><b>撇步</b><ul><li>對比結構：<b>expansive/bright ↔ contractive/dark</b>。</li></ul></div>"
+         },
+         {
+            "title": "43. Which of the following might be the safest vehicle color according to the study?",
+            "options": [
+               {
+                  "text": "black",
+                  "isCorrect": false
+               },
+               {
+                  "text": "red",
+                  "isCorrect": false
+               },
+               {
+                  "text": "silver",
+                  "isCorrect": false
+               },
+               {
+                  "text": "white",
+                  "isCorrect": true
+               }
+            ],
+            "hint": "<div><b>→ white.</b><br>（依研究，最安全的車色是？→ 白色。）<ul><li><b>定位：</b>「<b>Compared to white vehicles</b>, a number of colors, generally those lower on the visibility index, were associated with <b>higher crash risk</b>.」——其他顏色都是「相對於白色」風險較高，故白色最安全。</li><li><b>其他選項：</b>黑、紅、銀屬能見度較低或未列為基準的顏色。</li></ul><b>撇步</b><ul><li>「Compared to X」句型中，X 就是<b>基準／最佳者</b>。</li></ul></div>"
+         },
+         {
+            "title": "44. According to the passage, which of the following statements is true?",
+            "options": [
+               {
+                  "text": "Vehicles with dark colors have higher crash risk during daylight hours.",
+                  "isCorrect": true
+               },
+               {
+                  "text": "Vehicles with light colors have higher crash risk during daylight hours.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Vehicles with dark colors have lower crash risk during daylight hours.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Vehicles with light colors have more severe crashes during daylight hours.",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ Vehicles with dark colors have higher crash risk during daylight hours.</b><br>（深色車在白天時段的肇事風險較高。）<ul><li><b>定位：</b>「lower on the visibility index were associated with <b>higher crash risk</b>」＋「The association... was <b>strongest during daylight hours</b>」。</li><li><b>推論：</b>深色（收縮色）→ 能見度低 → 風險高，且白天關聯最強，故(A)正確。</li><li><b>其他選項：</b>方向與原文相反（淺色風險較低、深色風險較高）。</li></ul><b>撇步</b><ul><li>兩條線索相乘：<b>低能見度＝高風險</b>、<b>白天關聯最強</b>。</li></ul></div>"
+         },
+         {
+            "title": "45. Which of the following correlative factors has NOT been proven to be significant?",
+            "options": [
+               {
+                  "text": "Vehicle color and environmental factors",
+                  "isCorrect": true
+               },
+               {
+                  "text": "Vehicle color and crash risk",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Vehicle color and time of day",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Vehicle color and crash severity",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ Vehicle color and environmental factors.</b><br>（哪一組相關因素<b>尚未</b>被證明顯著？→ 車色與環境因素。）<ul><li><b>定位：</b>「although <b>environmental factors can also modify</b> the relationship... <b>Further work is required to quantify this</b>.」——環境因素的影響仍待量化，尚未證明顯著。</li><li><b>其他選項：</b>車色與肇事風險（clearly significant）、與時段（strongest during daylight）、與嚴重程度（analysis suggested）均有統計支持。</li></ul><b>撇步</b><ul><li>「Further work is required」＝<b>尚未證實</b>的訊號。</li></ul></div>"
+         }
+      ]
+   },
+   {
+      "title": "<div> One of the most dramatic features of the world is the cycle of day and night. Almost all species exhibit daily changes in their behavior and/or physiology. These daily rhythms are not simply a response to the 24-hour changes in the physical environment imposed by the earth turning on its axis but, instead, arise from a timekeeping system within the organism. This timekeeping system, or biological “clock,” allows the organism to anticipate and prepare for the changes in the physical environment that are associated with day and night, thereby ensuring that the organism will “do the right thing” at the right time of the day.<br><br>The synchrony of an organism with both its external and internal environments is critical to the organism's well-being and survival; a lack of synchrony between the organism and the external environment may lead to the individual's immediate demise. For example, if a nocturnal rodent were to venture from its burrow during broad daylight, the rodent would be exceptionally easy prey for other animals. Similarly, a lack of synchrony within the internal environment might lead to health problems in the individual, such as those associated with jet lag, shift work, and the accompanying sleep loss.<br><br>The mechanisms underlying the biological timekeeping systems and the potential consequences of their failure are among the issues addressed by researchers in the field of chronobiology. Although no single experiment serves as the defining event from which to date the beginning of modern research in chronobiology, studies conducted in the 1950s on circadian rhythmicity in fruit flies and in humans can be considered its foundation. The area of sleep research, which also is subsumed under the field of chronobiology, evolved somewhat independently, with the identification of various sleep stages around the same time. </div>",
+      "options": [],
+      "hint": "",
+      "subItems": [
+         {
+            "title": "46. What is the best topic of this passage?",
+            "options": [
+               {
+                  "text": "The Foundation of Chronobiology.",
+                  "isCorrect": true
+               },
+               {
+                  "text": "The Feature of Life Cycle.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "The Internal and External Environments.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "The Overview of Biological Mechanism.",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ The Foundation of Chronobiology.</b><br>（本文最適合的主題？→ 時間生物學的基礎。）<ul><li><b>結構：</b>先介紹生物時鐘（第一段）、失調的後果（第二段）、最後說明<b>chronobiology 這門學科的基礎</b>來自1950年代的果蠅與人類研究（第三段）。</li><li><b>其他選項：</b>(B)(C)只涵蓋局部；(D)過於籠統，未點出「chronobiology」這個全文歸結的學科。</li></ul><b>撇步</b><ul><li>主題題看<b>末段收束的學科名稱</b>：chronobiology。</li></ul></div>"
+         },
+         {
+            "title": "47. What does the word “subsumed” mean in the last paragraph?",
+            "options": [
+               {
+                  "text": "Included",
+                  "isCorrect": true
+               },
+               {
+                  "text": "Reduced",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Downsized",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Underestimated",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ Included.</b><br>（subsumed 是什麼意思？→ 被包含、歸入。）<ul><li><b>定位：</b>「The area of sleep research, which also is <b>subsumed under</b> the field of chronobiology...」</li><li><b>字義：</b>subsume＝把……歸入、納入（subsumed under＝歸屬於）。</li><li><b>其他選項：</b>reduce 減少；downsize 縮編；underestimate 低估。</li></ul><b>撇步</b><ul><li><b>subsume under</b> 是學術英文高頻字，等於 include。</li></ul></div>"
+         },
+         {
+            "title": "48. Which of the following is the result of an asynchrony of an organism with its internal environment?",
+            "options": [
+               {
+                  "text": "Daily leaf movements of a plant exposed to sunlight.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Nocturnal animals having a sound sleep during daylight.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "People experiencing difficulty falling asleep at night.",
+                  "isCorrect": true
+               },
+               {
+                  "text": "People feeling shocked when witnessing a car accident in the daytime.",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ People experiencing difficulty falling asleep at night.</b><br>（下列何者是生物與「內在環境」失調的結果？→ 人們晚上難以入睡。）<ul><li><b>定位：</b>第二段「a lack of synchrony <b>within the internal environment</b> might lead to health problems... such as those associated with <b>jet lag, shift work, and the accompanying sleep loss</b>.」</li><li><b>推論：</b>睡眠問題（難以入睡）正是內在失調的典型後果。</li><li><b>其他選項：</b>(A)植物葉片運動屬正常節律；(B)夜行性動物白天睡覺是正常同步；(D)驚嚇與生理時鐘無關。</li></ul><b>撇步</b><ul><li>把選項對應到原文的 <b>jet lag / shift work / sleep loss</b>。</li></ul></div>"
+         },
+         {
+            "title": "49. Which of the following is considered an external environment?",
+            "options": [
+               {
+                  "text": "An office setting.",
+                  "isCorrect": true
+               },
+               {
+                  "text": "A meditative activity.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "A biological timekeeping system.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "A desire to change one's behavior.",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ An office setting.</b><br>（下列何者屬於「外在環境」？→ 辦公室環境。）<ul><li><b>定位：</b>第一段「the 24-hour changes in the <b>physical environment</b> imposed by the earth turning on its axis」——外在環境指物理、社會的外部情境。</li><li><b>推論：</b>辦公室（光照、作息、工作時段）屬外部環境，會影響生物時鐘。</li><li><b>其他選項：</b>(B)冥想活動、(C)生物時鐘、(D)改變行為的意願，均屬內在或行為層面。</li></ul><b>撇步</b><ul><li>「外在」＝<b>物理、社會環境</b>；「內在」＝生理時鐘、體內狀態。</li></ul></div>"
+         },
+         {
+            "title": "50. According to this passage, which of the following statements is true?",
+            "options": [
+               {
+                  "text": "Chronobiology began with the studies on circadian rhythm in fruit flies and humans.",
+                  "isCorrect": true
+               },
+               {
+                  "text": "All species simply respond to the cycle of day and night.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "All species have an internal clock that is crucial for their survival.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Jet lag is a failure of a biological timekeeping mechanism.",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ Chronobiology began with the studies on circadian rhythm in fruit flies and humans.</b><br>（時間生物學始於對果蠅與人類晝夜節律的研究。）<ul><li><b>定位：</b>末段「studies conducted in the <b>1950s on circadian rhythmicity in fruit flies and in humans</b> can be considered its <b>foundation</b>.」——與(A)相符。</li><li><b>其他選項：</b>(B)文中明確說「<b>not simply a response</b>」，而源自內在時鐘；(C)文中用「almost all species」，非「all」；(D)文中把 jet lag 描述為「<b>內在環境失調</b>」，而非時鐘機制本身故障。</li></ul><b>撇步</b><ul><li>注意「<b>almost all</b>」與「all」的差別，這是最常見的錯誤選項。</li></ul></div>"
+         }
+      ]
+   }
+]

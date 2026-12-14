@@ -1,0 +1,456 @@
+[
+   {
+      "title": "The notorious candidate's speech was full of vague generalizations, offering no ______ solutions to the problem.",
+      "options": [
+         {
+            "text": "obscure",
+            "isCorrect": false
+         },
+         {
+            "text": "concrete",
+            "isCorrect": true
+         },
+         {
+            "text": "doubtful",
+            "isCorrect": false
+         },
+         {
+            "text": "indistinct",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>31. ...offering no concrete solutions to the problem.</b><br>（這位惡名昭彰的候選人演講充滿空泛的概括，沒有提出任何具體的解決方案。）<ul><li><b>考點：</b><b>concrete</b>＝具體的（反義：vague、abstract）。</li><li><b>線索：</b>vague generalizations（空泛的概括）↔ 空格需與 vague 對比 → 具體的。</li><li><b>其他選項：</b>obscure 晦澀的；doubtful 可疑的；indistinct 模糊的（都與 vague 同向，不能形成對比）。</li></ul><b>撇步</b><ul><li>「vague ↔ <b>concrete</b>」是固定對比。</li></ul></div>"
+   },
+   {
+      "title": "The government's new well-acclaimed policy seeks to improve people's lives by ______ the gap between the rich and the poor.",
+      "options": [
+         {
+            "text": "widening",
+            "isCorrect": false
+         },
+         {
+            "text": "bridging",
+            "isCorrect": true
+         },
+         {
+            "text": "advancing",
+            "isCorrect": false
+         },
+         {
+            "text": "maintaining",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>32. ...seeks to improve people's lives by bridging the gap between the rich and the poor.</b><br>（這項備受好評的新政策，希望透過縮小貧富差距來改善人民生活。）<ul><li><b>考點：</b><b>bridge the gap</b>＝縮小差距（固定搭配）。</li><li><b>線索：</b>improve people's lives（改善生活）＋gap between rich and poor → 縮小差距。</li><li><b>其他選項：</b>widen 擴大（反義）；advance 推進；maintain 維持。</li></ul><b>撇步</b><ul><li>gap 的動詞搭配：<b>bridge / narrow / close</b>（縮小）、<b>widen</b>（擴大）。</li></ul></div>"
+   },
+   {
+      "title": "Spreading false information on social media can seriously ______ public trust in official institutions, making it harder for people to distinguish facts from misinformation.",
+      "options": [
+         {
+            "text": "enhance",
+            "isCorrect": false
+         },
+         {
+            "text": "restore",
+            "isCorrect": false
+         },
+         {
+            "text": "strengthen",
+            "isCorrect": false
+         },
+         {
+            "text": "undermine",
+            "isCorrect": true
+         }
+      ],
+      "hint": "<div><b>33. ...can seriously undermine public trust in official institutions...</b><br>（在社群媒體散布假訊息會嚴重侵蝕民眾對官方機構的信任，使人更難分辨事實與錯誤資訊。）<ul><li><b>考點：</b><b>undermine</b>＝侵蝕、削弱（信任、權威、信心）。</li><li><b>線索：</b>false information（假訊息）＋harder to distinguish facts（更難分辨）→ 負面影響。</li><li><b>其他選項：</b>enhance／strengthen 強化、restore 恢復（皆為正向，與語意相反）。</li></ul><b>撇步</b><ul><li>trust、confidence、authority 的負面動詞首選 <b>undermine</b>。</li></ul></div>"
+   },
+   {
+      "title": "His ______ about different cultures inspired him to travel to many countries and learn new languages.",
+      "options": [
+         {
+            "text": "cruelty",
+            "isCorrect": false
+         },
+         {
+            "text": "curiosity",
+            "isCorrect": true
+         },
+         {
+            "text": "hostility",
+            "isCorrect": false
+         },
+         {
+            "text": "casualty",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>34. His curiosity about different cultures inspired him to travel to many countries and learn new languages.</b><br>（他對不同文化的好奇心，激勵他走訪許多國家並學習新語言。）<ul><li><b>考點：</b><b>curiosity about</b>＝對……的好奇心。</li><li><b>線索：</b>inspired him to travel（激勵他旅行）→ 正向動機 → 好奇心。</li><li><b>其他選項：</b>cruelty 殘酷；hostility 敵意；casualty 傷亡（注意拼字與 curiosity 相近）。</li></ul><b>撇步</b><ul><li><b>curiosity（好奇心）vs casualty（傷亡）</b>——拼字易混，注意 -os- / -su-。</li></ul></div>"
+   },
+   {
+      "title": "Young children have a limited concentration ______ and can't focus on one activity for a long time.",
+      "options": [
+         {
+            "text": "scale",
+            "isCorrect": false
+         },
+         {
+            "text": "spot",
+            "isCorrect": false
+         },
+         {
+            "text": "slot",
+            "isCorrect": false
+         },
+         {
+            "text": "span",
+            "isCorrect": true
+         }
+      ],
+      "hint": "<div><b>35. Young children have a limited concentration span and can't focus on one activity for a long time.</b><br>（幼兒的注意力持續時間有限，無法長時間專注於一項活動。）<ul><li><b>考點：</b><b>concentration span</b>（＝attention span）＝注意力持續時間。</li><li><b>線索：</b>can't focus for a long time（無法長時間專注）→ 時間長度。</li><li><b>其他選項：</b>scale 規模；spot 地點；slot 時段（slot 較指安排好的時段，非持續長度）。</li></ul><b>撇步</b><ul><li><b>attention / concentration span</b>；另有 life span（壽命）、time span（時間跨度）。</li></ul></div>"
+   },
+   {
+      "title": "Analysts estimate sales could reach $300 million a year once regulatory ______ are cleared and full marketing gets under way.",
+      "options": [
+         {
+            "text": "hurdles",
+            "isCorrect": true
+         },
+         {
+            "text": "pillars",
+            "isCorrect": false
+         },
+         {
+            "text": "rebates",
+            "isCorrect": false
+         },
+         {
+            "text": "esteems",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>36. ...once regulatory hurdles are cleared and full marketing gets under way.</b><br>（分析師估計，一旦排除法規障礙、全面行銷展開，年銷售額可達三億美元。）<ul><li><b>考點：</b><b>hurdle</b>＝障礙、關卡（clear a hurdle＝排除障礙）。</li><li><b>線索：</b>are cleared（被清除）＋regulatory（法規的）→ 法規障礙。</li><li><b>其他選項：</b>pillar 支柱；rebate 回扣、折扣；esteem 尊重。</li></ul><b>撇步</b><ul><li><b>regulatory hurdles</b>（法規關卡）是商業新聞高頻搭配。</li></ul></div>"
+   },
+   {
+      "title": "Aware of the potential consequences, he found it impossible to resist the overwhelming ______ to check his phone during the important meeting.",
+      "options": [
+         {
+            "text": "compensation",
+            "isCorrect": false
+         },
+         {
+            "text": "determination",
+            "isCorrect": false
+         },
+         {
+            "text": "frustration",
+            "isCorrect": false
+         },
+         {
+            "text": "temptation",
+            "isCorrect": true
+         }
+      ],
+      "hint": "<div><b>37. ...he found it impossible to resist the overwhelming temptation to check his phone...</b><br>（儘管知道可能的後果，他仍無法抗拒在重要會議中查看手機的強烈誘惑。）<ul><li><b>考點：</b><b>temptation</b>＝誘惑；resist the temptation to＋V＝抗拒……的誘惑。</li><li><b>線索：</b>impossible to resist（無法抗拒）→ 誘惑。</li><li><b>其他選項：</b>compensation 補償；determination 決心；frustration 挫折。</li></ul><b>撇步</b><ul><li>可搭配 resist 的只有 <b>temptation</b>（resist the temptation）。</li></ul></div>"
+   },
+   {
+      "title": "Research has frequently discussed the potential ______ consequences of lack of exercise, stressing its threat on our health.",
+      "options": [
+         {
+            "text": "evolutionary",
+            "isCorrect": false
+         },
+         {
+            "text": "deferential",
+            "isCorrect": false
+         },
+         {
+            "text": "detrimental",
+            "isCorrect": true
+         },
+         {
+            "text": "revolutionary",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>38. ...the potential detrimental consequences of lack of exercise, stressing its threat on our health.</b><br>（研究經常討論缺乏運動可能帶來的負面後果，強調它對健康的威脅。）<ul><li><b>考點：</b><b>detrimental</b>＝有害的（detrimental to health）。</li><li><b>線索：</b>threat on our health（對健康的威脅）→ 負面後果。</li><li><b>其他選項：</b>evolutionary 演化的；deferential 恭敬的；revolutionary 革命的（三者皆與拼字 detri- 易混）。</li></ul><b>撇步</b><ul><li><b>detrimental（有害）vs deferential（恭敬）</b>——一個字母之差，注意上下文。</li></ul></div>"
+   },
+   {
+      "title": "The flight made an emergency landing after experiencing severe ______ that injured dozens of passengers.",
+      "options": [
+         {
+            "text": "hydration",
+            "isCorrect": false
+         },
+         {
+            "text": "turbulence",
+            "isCorrect": true
+         },
+         {
+            "text": "magnitude",
+            "isCorrect": false
+         },
+         {
+            "text": "depreciation",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>39. The flight made an emergency landing after experiencing severe turbulence that injured dozens of passengers.</b><br>（這架班機在遭遇造成數十名乘客受傷的強烈亂流後緊急降落。）<ul><li><b>考點：</b><b>turbulence</b>＝亂流、氣流不穩。</li><li><b>線索：</b>flight（班機）＋emergency landing（緊急降落）→ 亂流。</li><li><b>其他選項：</b>hydration 補水；magnitude 規模（地震強度）；depreciation 貶值。</li></ul><b>撇步</b><ul><li>飛行遇「亂流」→ <b>turbulence</b>；地震「規模」→ magnitude。</li></ul></div>"
+   },
+   {
+      "title": "Teachers may encourage their students to ______ more persuasive language into their writing so as to convince the audience of their viewpoints effectively.",
+      "options": [
+         {
+            "text": "inhale",
+            "isCorrect": false
+         },
+         {
+            "text": "collaborate",
+            "isCorrect": false
+         },
+         {
+            "text": "incorporate",
+            "isCorrect": true
+         },
+         {
+            "text": "subordinate",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>40. ...encourage their students to incorporate more persuasive language into their writing...</b><br>（老師可鼓勵學生在寫作中融入更具說服力的語言，以有效說服讀者接受其觀點。）<ul><li><b>考點：</b><b>incorporate A into B</b>＝將 A 納入 B。</li><li><b>線索：</b>___ more persuasive language <b>into</b> their writing → 需要能接 into 的「納入」動詞。</li><li><b>其他選項：</b>inhale 吸入；collaborate 合作（collaborate with）；subordinate 使從屬（subordinate to）。</li></ul><b>撇步</b><ul><li>看到 <b>into</b> → 聯想 incorporate / integrate / merge。</li></ul></div>"
+   },
+   {
+      "title": "<div> In the modern era, traveling has become significantly more accessible, primarily due to technological advancements and expansive transport networks. Nowadays, travelers can arrange accommodations, reserve flights, and navigate foreign cities via digital platforms <u>&nbsp;&nbsp; 41 &nbsp;&nbsp;</u>. No longer are they required to <u>&nbsp;&nbsp; 42 &nbsp;&nbsp;</u> to a more conventional means of seeking help from local travel agencies and tour operators, which is more time consuming and costly. Nonetheless, the proliferation of budget airlines and mass tourism brought about by modern tourism has engendered surprising <u>&nbsp;&nbsp; 43 &nbsp;&nbsp;</u>, notably environmental degradation and cultural assimilation. <u>&nbsp;&nbsp; 44 &nbsp;&nbsp;</u>, it is obligatory for travelers to adopt responsible practices, such as minimizing waste and respecting local customs. <u>&nbsp;&nbsp; 45 &nbsp;&nbsp;</u> conscious efforts, tourists can uphold sustainable tourism and preserve the integrity of destinations for future generations. </div>",
+      "options": [],
+      "hint": "",
+      "subItems": [
+         {
+            "title": "41",
+            "options": [
+               {
+                  "text": "for the sake of working",
+                  "isCorrect": false
+               },
+               {
+                  "text": "without much effort",
+                  "isCorrect": true
+               },
+               {
+                  "text": "on account of the setback",
+                  "isCorrect": false
+               },
+               {
+                  "text": "in spite of the convenience",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>41. ...travelers can arrange accommodations, reserve flights, and navigate foreign cities via digital platforms without much effort.</b><br>（如今旅客只要透過數位平台，就能不費力地安排住宿、預訂機票、在外國城市中導航。）<ul><li><b>考點：</b><b>without much effort</b>＝不費力地（副詞片語修飾前面的動作）。</li><li><b>線索：</b>前句 traveling has become <b>more accessible</b>（更容易）→ 不費力。</li><li><b>其他選項：</b>for the sake of working（為了工作）不合；on account of the setback（由於挫折）與「更容易」矛盾；in spite of the convenience（儘管方便）語意衝突。</li></ul><b>撇步</b><ul><li>空格前是「方便、容易」的正向敘述 → 選同樣正向的副詞片語。</li></ul></div>"
+         },
+         {
+            "title": "42",
+            "options": [
+               {
+                  "text": "attach",
+                  "isCorrect": false
+               },
+               {
+                  "text": "amount",
+                  "isCorrect": false
+               },
+               {
+                  "text": "refrain",
+                  "isCorrect": false
+               },
+               {
+                  "text": "resort",
+                  "isCorrect": true
+               }
+            ],
+            "hint": "<div><b>42. No longer are they required to resort to a more conventional means of seeking help...</b><br>（他們不再需要求助於更傳統的方式，也就是向當地旅行社與旅行業者尋求協助。）<ul><li><b>考點：</b><b>resort to</b>＝求助於、訴諸（後面接名詞）。</li><li><b>辨析：</b>attach to 附於；amount to 總計、等同；refrain from 避免（介系詞是 from，不是 to）。</li><li><b>線索：</b>空格後是 <b>to</b> a more conventional means（求助於更傳統的方式）→ resort to。</li></ul><b>撇步</b><ul><li>接 <b>to</b> 的片語動詞：resort to、attach to、amount to；refrain 要接 <b>from</b>。</li></ul></div>"
+         },
+         {
+            "title": "43",
+            "options": [
+               {
+                  "text": "advantages",
+                  "isCorrect": false
+               },
+               {
+                  "text": "rewards",
+                  "isCorrect": false
+               },
+               {
+                  "text": "impacts",
+                  "isCorrect": true
+               },
+               {
+                  "text": "awards",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>43. ...has engendered surprising impacts, notably environmental degradation and cultural assimilation.</b><br>（現代旅遊帶來的廉價航空與大眾觀光，造成了令人意外的衝擊，尤其是環境退化與文化同化。）<ul><li><b>考點：</b><b>impact</b>＝影響、衝擊（可正可負；此處指負面）。</li><li><b>線索：</b>後面接 environmental degradation（環境退化）、cultural assimilation（文化同化）→ 負面衝擊。</li><li><b>其他選項：</b>advantage 優點；reward 報酬；award 獎項（三者皆為正面或不合語意）。</li></ul><b>撇步</b><ul><li><b>surprising impacts</b>（令人意外的衝擊）；冒號後列舉的是負面結果。</li></ul></div>"
+         },
+         {
+            "title": "44",
+            "options": [
+               {
+                  "text": "Consequently",
+                  "isCorrect": true
+               },
+               {
+                  "text": "Presumably",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Subsequently",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Deliberately",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>44. Consequently, it is obligatory for travelers to adopt responsible practices...</b><br>（因此，旅客必須採取負責任的做法……）<ul><li><b>考點：</b><b>Consequently</b>＝因此（表因果）。</li><li><b>線索：</b>前句說觀光造成環境退化與文化同化 → 所以旅客「必須」負責任。</li><li><b>其他選項：</b>Presumably 想必；Subsequently 隨後（表時間，不表因果）；Deliberately 故意地。</li></ul><b>撇步</b><ul><li>前因後果 → <b>Consequently / Therefore</b>；<b>Subsequently</b> 是時間先後。</li></ul></div>"
+         },
+         {
+            "title": "45",
+            "options": [
+               {
+                  "text": "Through",
+                  "isCorrect": true
+               },
+               {
+                  "text": "As",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Upon",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Since",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>45. Through conscious efforts, tourists can uphold sustainable tourism...</b><br>（透過有意識的努力，旅客得以維護永續觀光……）<ul><li><b>考點：</b><b>Through</b>＝藉由、透過（表手段）。</li><li><b>線索：</b>空格後是 conscious efforts（努力），後面是 can uphold（得以維護）→ 手段。</li><li><b>其他選項：</b>As 當作／當……時；Upon 一……就；Since 自從／因為（皆不表手段）。</li></ul><b>撇步</b><ul><li>「藉由……（手段）」→ <b>Through / By</b> ＋ 名詞。</li></ul></div>"
+         }
+      ]
+   },
+   {
+      "title": "<div> The construction of the Egyptian pyramids has long fascinated historians, engineers, and spiritual seekers alike. While mainstream archaeology attributes these monumental structures to skilled labor and stone tools, the Seth Material—a series of spiritual teachings said to be received by Jane Roberts in the 1960s and 70s through a trance-like state—offers a radically different explanation. According to the Seth Material, the pyramids were not built through physical exertion alone, but by employing a forgotten mastery of “inner sound” and consciousness to manipulate matter.<br><br>The Seth Material suggests that ancient Egyptians understood how to use sound not just as a sensory experience but as a force capable of altering matter's density. This allowed massive stone blocks to be lifted without traditional machinery. In addition, the Seth Material introduced the concept of “coordinate points,” specific locations in space-time where consciousness and physical reality intersect more readily. These energetic zones could have allowed ancient builders to assemble structures with greater ease—possibly using focused thought or conscious will rather than just tools and labor. From this view, the pyramids were more than tombs; they were multi-dimensional tools, perhaps even serving as gateways between physical and non-physical realms.<br><br>This theory, while unconventional, invites several positive interpretations. It challenges materialist assumptions and encourages expansive thinking about human potential and the spiritual dimensions of ancient technology. The notion of using sound and mental focus to shape reality echoes concepts found in other ancient wisdom traditions, such as Tibetan monks chanting to move objects. Some contemporary researchers have even explored whether the pyramids' locations correspond with subtle Earth energies, lending a degree of speculative support to the coordinate point concept. At the very least, the whole theory adds symbolic value, portraying the pyramids as the result of a civilization deeply in tune with the universe, not just with stone.<br><br>However, these ideas are met with strong skepticism in academic circles. There is no physical or historical evidence of tools or knowledge that could manipulate matter through consciousness. The Seth Material, being channeled, lacks peer-reviewed validation and relies heavily on belief and interpretation. Moreover, critics argue that attributing ancient achievements to mystical forces can undermine the ingenuity and labor of real human workers, engineers, and societies who demonstrated incredible organizational and technical skill for their time.<br><br>In essence, while the Seth Material offers a poetic and metaphysically rich perspective, it remains speculative and largely unsupported by conventional science. Still, its imaginative framework can inspire new ways of thinking about what ancient civilizations might have known—and what we have yet to rediscover. </div>",
+      "options": [],
+      "hint": "",
+      "subItems": [
+         {
+            "title": "46. Which of the following best describes the overall structure of this passage?",
+            "options": [
+               {
+                  "text": "A spiritual philosophy advocating a non-materialist history.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "A technical rejection of purely metaphysical assumptions.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "A balanced comparison between two contrasting theories.",
+                  "isCorrect": true
+               },
+               {
+                  "text": "A chronological narration of pyramid construction methods.",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ A balanced comparison between two contrasting theories.</b><br>（本文的整體結構最適合描述為？→ 兩種對立理論的平衡比較。）<ul><li><b>結構分析：</b>①主流考古學（人力＋石製工具）②Seth Material 的另類說法（聲音、意識）③該理論的正向解讀④學術界的質疑⑤結論（詩意但缺乏科學支持）。</li><li><b>為何是 (C)：</b>全文兩方並陳，既肯定其想像力，也指出缺乏實證，屬<b>平衡比較</b>。</li><li><b>其他選項：</b>(A) 作者並非主張該理論；(B) 後半雖有批評，但整體不是「技術性駁斥」；(D) 沒有按時間順序敘述工法。</li></ul><b>撇步</b><ul><li>結構題先畫出「立場—反立場—評價」的地圖，再選最中性的描述。</li></ul></div>"
+         },
+         {
+            "title": "47. Which of the following is NOT discussed in this passage?",
+            "options": [
+               {
+                  "text": "The claim that pyramids functioned as astronomical observatories.",
+                  "isCorrect": true
+               },
+               {
+                  "text": "The concept that sound was used to alter the density of stone blocks.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "The mainstream view that skilled labor and stone tools built pyramids.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "The concerns that theories involving inner sound lack empirical support.",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ The claim that pyramids functioned as astronomical observatories.</b><br>（下列何者<b>未</b>在文中討論？→ 金字塔作為天文觀測臺的說法。）<ul><li><b>定位：</b>文中提到金字塔可能是「multi-dimensional tools」「gateways」，但<b>從未</b>提及天文觀測功能。</li><li><b>其他選項：</b>(B) 聲音改變石塊密度（第二段）；(C) 主流觀點（第一段）；(D) 缺乏實證的質疑（第四段）——皆在文中。</li></ul><b>撇步</b><ul><li>否定題：三個「文中找得到」，剩下那個就是答案。</li></ul></div>"
+         },
+         {
+            "title": "48. According to the passage, what purpose does the comparison to Tibetan monks serve?",
+            "options": [
+               {
+                  "text": "Proving that sound has seldom been used to levitate objects.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Refuting the Seth Material by pointing out alternative explanations.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Providing an example of similar metaphysical claims across cultures.",
+                  "isCorrect": true
+               },
+               {
+                  "text": "Explaining why Eastern traditions had better technology than Egyptians.",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ Providing an example of similar metaphysical claims across cultures.</b><br>（文中比較西藏僧侶的用意？→ 提供其他文化中類似形上主張的例子。）<ul><li><b>定位：</b>第三段「The notion of using sound and mental focus to shape reality <b>echoes concepts found in other ancient wisdom traditions</b>, such as Tibetan monks chanting to move objects.」</li><li><b>推論：</b>echoes concepts（呼應其他傳統的概念）＝跨文化的類似主張。</li><li><b>其他選項：</b>(A) 與文意相反；(B) 這個例子是<b>支持</b>而非反駁；(D) 文中未比較技術優劣。</li></ul><b>撇步</b><ul><li>例證題找「such as」前的關鍵詞：<b>echoes concepts in other traditions</b>。</li></ul></div>"
+         },
+         {
+            "title": "49. According to the passage, how does the Seth Material explain pyramids differently from the traditional view?",
+            "options": [
+               {
+                  "text": "It proposes that pyramids were constructed by ancient machines.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "It emphasizes the technological advancements of ancient Egyptians.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "It argues that aliens were responsible for the construction of pyramids.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "It suggests that mental focus and sound played a role in building pyramids.",
+                  "isCorrect": true
+               }
+            ],
+            "hint": "<div><b>→ It suggests that mental focus and sound played a role in building pyramids.</b><br>（Seth Material 如何不同於傳統觀點？→ 主張聲音與心智專注在建構中發揮作用。）<ul><li><b>定位：</b>第一段「not built through physical exertion alone, but by employing a forgotten mastery of 'inner sound' and consciousness to manipulate matter」＋第二段「using focused thought or conscious will rather than just tools and labor」。</li><li><b>其他選項：</b>(A) 古代機械（文中正是「不需傳統機械」）；(B) 科技進步（相反）；(C) 外星人（未提）。</li></ul><b>撇步</b><ul><li>對比題抓 not A but B 的句型，答案就是 B。</li></ul></div>"
+         },
+         {
+            "title": "50. Which of the following is directly implied about the Seth Material's explanation of pyramid construction?",
+            "options": [
+               {
+                  "text": "It is rooted in forgotten ancient texts.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "It relies heavily on archaeological relics.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "It was widely accepted in the 1960s and 70s.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "It suggests a reality where thought influences matter.",
+                  "isCorrect": true
+               }
+            ],
+            "hint": "<div><b>→ It suggests a reality where thought influences matter.</b><br>（關於 Seth Material 的解釋，下列何者可直接推得？→ 它暗示存在一個「思想能影響物質」的實在。）<ul><li><b>定位：</b>第一段「mastery of 'inner sound' and <b>consciousness to manipulate matter</b>」＋第二段「coordinate points, specific locations where <b>consciousness and physical reality intersect</b>」＋「using focused thought or conscious will」。</li><li><b>推論：</b>意識、思想能影響物質密度與實體 → 正是 (D)。</li><li><b>其他選項：</b>(A) 它是通靈資料（channeled），不依古文本；(B) 文中說缺乏實物證據；(C) 1960–70 年代是<b>開始流傳</b>，非被廣泛接受。</li></ul><b>撇步</b><ul><li>推論題抓<b>重複出現的關鍵概念</b>：consciousness、manipulate matter、focused thought。</li></ul></div>"
+         }
+      ]
+   }
+]

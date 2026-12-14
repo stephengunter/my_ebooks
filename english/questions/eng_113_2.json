@@ -1,0 +1,449 @@
+[
+   {
+      "title": "I need to check the ______ date on the milk before using it to make sure it is still fresh.",
+      "options": [
+         {
+            "text": "expert",
+            "isCorrect": false
+         },
+         {
+            "text": "expiry",
+            "isCorrect": true
+         },
+         {
+            "text": "expatriate",
+            "isCorrect": false
+         },
+         {
+            "text": "extensive",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>31. I need to check the expiry date on the milk before using it to make sure it is still fresh.</b><br>（使用前我要看一下牛奶的有效期限，確認還新鮮。）<ul><li><b>考點：</b><b>expiry date</b>＝有效期限（美式常說 expiration date）。</li><li><b>線索：</b>milk（牛奶）＋still fresh（還新鮮）→ 有效期限。</li><li><b>其他選項：</b>expert 專家；expatriate 僑居者；extensive 廣泛的（皆為拼字相近的干擾項）。</li></ul><b>撇步</b><ul><li>食品包裝上的「期限」→ <b>expiry / expiration date</b>。</li></ul></div>"
+   },
+   {
+      "title": "When the Europeans arrived, the Indians in the Southwest America had been ______ their farmland for centuries.",
+      "options": [
+         {
+            "text": "irrigating",
+            "isCorrect": true
+         },
+         {
+            "text": "inveigling",
+            "isCorrect": false
+         },
+         {
+            "text": "irradiating",
+            "isCorrect": false
+         },
+         {
+            "text": "intimidating",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>32. ...the Indians in the Southwest America had been irrigating their farmland for centuries.</b><br>（歐洲人到達時，美國西南部的印第安人已灌溉農田數百年。）<ul><li><b>考點：</b><b>irrigate</b>＝灌溉（irrigation 灌溉）。</li><li><b>線索：</b>farmland（農田）＋for centuries（數百年）→ 灌溉。</li><li><b>其他選項：</b>inveigle 誘騙；irradiate 照射、輻照；intimidate 恐嚇。</li></ul><b>撇步</b><ul><li><b>irrigate（灌溉）vs irradiate（照射）</b>只差一個字母，靠「農田」判斷。</li></ul></div>"
+   },
+   {
+      "title": "Some types of animals have ceased to exist; they have become ______ from the earth.",
+      "options": [
+         {
+            "text": "prevalent",
+            "isCorrect": false
+         },
+         {
+            "text": "insured",
+            "isCorrect": false
+         },
+         {
+            "text": "obtained",
+            "isCorrect": false
+         },
+         {
+            "text": "extinct",
+            "isCorrect": true
+         }
+      ],
+      "hint": "<div><b>33. Some types of animals have ceased to exist; they have become extinct from the earth.</b><br>（有些動物已不復存在，牠們已從地球上絕跡。）<ul><li><b>考點：</b><b>extinct</b>＝絕種的、絕跡的（名詞 extinction）。</li><li><b>線索：</b>ceased to exist（已不存在）→ 絕種。</li><li><b>其他選項：</b>prevalent 普遍的；insured 投保的；obtained 獲得的。</li></ul><b>撇步</b><ul><li>cease to exist ≈ <b>be extinct</b>（同義替換）。</li></ul></div>"
+   },
+   {
+      "title": "I can't tell you ______ what the ingredients are for that cake, but I'll phone you when I get home and have a look at my recipe book.",
+      "options": [
+         {
+            "text": "offhand",
+            "isCorrect": true
+         },
+         {
+            "text": "onward",
+            "isCorrect": false
+         },
+         {
+            "text": "vigorously",
+            "isCorrect": false
+         },
+         {
+            "text": "bashfully",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>34. I can't tell you offhand what the ingredients are for that cake...</b><br>（我一時無法直接告訴你那個蛋糕的材料，但回家看食譜後再打給你。）<ul><li><b>考點：</b><b>offhand</b>＝未經準備地、一時（想不起來）。</li><li><b>線索：</b>I can't tell you ___（無法立即說出）＋but I'll phone you when I get home（回家再查）→ 一時之間。</li><li><b>其他選項：</b>onward 向前；vigorously 有力地；bashfully 害羞地。</li></ul><b>撇步</b><ul><li><b>can't tell you offhand</b> 是「一時說不上來」的固定說法。</li></ul></div>"
+   },
+   {
+      "title": "The little girl caught a ______ of her birthday cake before her mother shut the kitchen door.",
+      "options": [
+         {
+            "text": "gaze",
+            "isCorrect": false
+         },
+         {
+            "text": "stare",
+            "isCorrect": false
+         },
+         {
+            "text": "survey",
+            "isCorrect": false
+         },
+         {
+            "text": "glimpse",
+            "isCorrect": true
+         }
+      ],
+      "hint": "<div><b>35. The little girl caught a glimpse of her birthday cake before her mother shut the kitchen door.</b><br>（媽媽關上廚房門前，小女孩瞥見了她的生日蛋糕。）<ul><li><b>考點：</b><b>catch a glimpse of</b>＝瞥見（一瞬間看到）。</li><li><b>線索：</b>before her mother shut the door（門關上之前）→ 短暫看到。</li><li><b>其他選項：</b>gaze（凝視）、stare（盯著看）、survey（審視）都是「長時間看」，不能搭配 catch a...of。</li></ul><b>撇步</b><ul><li>「短暫看一眼」＝<b>catch a glimpse of / catch sight of</b>。</li></ul></div>"
+   },
+   {
+      "title": "The strange occurrence in the sky ______ the scientists, who had never seen anything like it before.",
+      "options": [
+         {
+            "text": "drizzled",
+            "isCorrect": false
+         },
+         {
+            "text": "muffled",
+            "isCorrect": false
+         },
+         {
+            "text": "ruffled",
+            "isCorrect": false
+         },
+         {
+            "text": "puzzled",
+            "isCorrect": true
+         }
+      ],
+      "hint": "<div><b>36. The strange occurrence in the sky puzzled the scientists, who had never seen anything like it before.</b><br>（天空中奇特的現象讓科學家困惑，他们從未見過這種事。）<ul><li><b>考點：</b><b>puzzle</b>＝使困惑、使費解。</li><li><b>線索：</b>strange occurrence（奇特現象）＋had never seen anything like it（從未見過）→ 困惑。</li><li><b>其他選項：</b>drizzle 下毛毛雨；muffle 使（聲音）減弱；ruffle 弄皺、使不安。</li></ul><b>撇步</b><ul><li>「無法理解、從未見過」→ <b>puzzle / baffle / confuse</b>。</li></ul></div>"
+   },
+   {
+      "title": "By regulation, it is ______ for all workers to wear protective clothing when they are operating the machine.",
+      "options": [
+         {
+            "text": "diligent",
+            "isCorrect": false
+         },
+         {
+            "text": "overwhelming",
+            "isCorrect": false
+         },
+         {
+            "text": "industrious",
+            "isCorrect": false
+         },
+         {
+            "text": "obligatory",
+            "isCorrect": true
+         }
+      ],
+      "hint": "<div><b>37. By regulation, it is obligatory for all workers to wear protective clothing when they are operating the machine.</b><br>（依規定，所有工人在操作機器時都必須穿著防護衣。）<ul><li><b>考點：</b><b>obligatory</b>＝義務的、強制的（it is obligatory for sb. to V）。</li><li><b>線索：</b>By regulation（依規定）＋all workers（所有工人）→ 強制。</li><li><b>其他選項：</b>diligent 勤勉的；overwhelming 壓倒性的；industrious 勤勞的（皆形容人的特質，不表義務）。</li></ul><b>撇步</b><ul><li>「依規定必須」→ <b>obligatory / mandatory / compulsory</b>。</li></ul></div>"
+   },
+   {
+      "title": "The oriental rugs on display were woven on a ______ by hand strictly following the traditional technique.",
+      "options": [
+         {
+            "text": "doom",
+            "isCorrect": false
+         },
+         {
+            "text": "loom",
+            "isCorrect": true
+         },
+         {
+            "text": "boom",
+            "isCorrect": false
+         },
+         {
+            "text": "bloom",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>38. The oriental rugs on display were woven on a loom by hand...</b><br>（展出的東方地毯是在織布機上純手工、嚴格依傳統技法編織而成。）<ul><li><b>考點：</b><b>loom</b>＝織布機。</li><li><b>線索：</b>rugs（地毯）＋woven（編織）→ 織布機。</li><li><b>其他選項：</b>doom 厄運；boom 繁榮、轟鳴；bloom 開花。</li></ul><b>撇步</b><ul><li><b>loom（織布機）</b>與 boom、bloom、doom 只差首字母，靠「woven」判斷。</li></ul></div>"
+   },
+   {
+      "title": "Dana and Joe fell in love ______ with each other, which neither of them ever expected to happen, after getting together again at the class reunion.",
+      "options": [
+         {
+            "text": "accidentally",
+            "isCorrect": true
+         },
+         {
+            "text": "effectively",
+            "isCorrect": false
+         },
+         {
+            "text": "influentially",
+            "isCorrect": false
+         },
+         {
+            "text": "occasionally",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>39. Dana and Joe fell in love accidentally with each other, which neither of them ever expected to happen...</b><br>（Dana 與 Joe 意外地愛上彼此，這是兩人都沒料到的，就在同學會重逢之後。）<ul><li><b>考點：</b><b>accidentally</b>＝意外地、偶然地。</li><li><b>線索：</b>neither of them ever expected（兩人都沒想到）→ 意外。</li><li><b>其他選項：</b>effectively 有效地；influentially 有影響力地；occasionally 偶爾地。</li></ul><b>撇步</b><ul><li>「沒料到」→ <b>accidentally / unexpectedly</b>；occasionally 講頻率，不講意外。</li></ul></div>"
+   },
+   {
+      "title": "The sudden news of this world-renowned company's bankruptcy filled the employees with ______ and uncertainty about their near future.",
+      "options": [
+         {
+            "text": "discrepancy",
+            "isCorrect": false
+         },
+         {
+            "text": "distinction",
+            "isCorrect": false
+         },
+         {
+            "text": "dismantle",
+            "isCorrect": false
+         },
+         {
+            "text": "dismay",
+            "isCorrect": true
+         }
+      ],
+      "hint": "<div><b>40. The sudden news of this world-renowned company's bankruptcy filled the employees with dismay and uncertainty...</b><br>（這家世界知名公司破產的突發消息，讓員工充滿驚愕與對未來的不確定感。）<ul><li><b>考點：</b><b>dismay</b>＝驚愕、沮喪（fill sb. with dismay）。</li><li><b>線索：</b>bankruptcy（破產）＋uncertainty（不確定）→ 負面情緒。</li><li><b>其他選項：</b>discrepancy 差異；distinction 區別；dismantle 拆卸（動詞，詞性不合）。</li></ul><b>撇步</b><ul><li>「fill sb. with ＋情緒名詞」是固定句型，先確認詞性為名詞。</li></ul></div>"
+   },
+   {
+      "title": "Lucy worked diligently to finish writing up the project her boss assigned to her. In fact, she ______ to help out with the part her colleague was supposed to do.",
+      "options": [
+         {
+            "text": "went an extra mile",
+            "isCorrect": true
+         },
+         {
+            "text": "drew the line",
+            "isCorrect": false
+         },
+         {
+            "text": "twisted her arm",
+            "isCorrect": false
+         },
+         {
+            "text": "went down in flames",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>41. In fact, she went an extra mile to help out with the part her colleague was supposed to do.</b><br>（事實上，她還額外多做了本應由同事負責的部分。）<ul><li><b>考點：</b><b>go the extra mile</b>＝多付出、額外努力（此處作 went an extra mile）。</li><li><b>線索：</b>diligently（勤奮地）＋help out with the part her colleague was supposed to do（幫同事做他該做的部分）→ 額外付出。</li><li><b>其他選項：</b>draw the line 劃清界線；twist one's arm 施壓；go down in flames 慘敗。</li></ul><b>撇步</b><ul><li>片語題先抓<b>前後文的褒貶</b>：此處是正面讚美。</li></ul></div>"
+   },
+   {
+      "title": "Walking into an interview with a panel of stern-faced executives can be quite ______ for even the most confident job applicant.",
+      "options": [
+         {
+            "text": "intimate",
+            "isCorrect": false
+         },
+         {
+            "text": "intelligent",
+            "isCorrect": false
+         },
+         {
+            "text": "intellectual",
+            "isCorrect": false
+         },
+         {
+            "text": "intimidating",
+            "isCorrect": true
+         }
+      ],
+      "hint": "<div><b>42. Walking into an interview with a panel of stern-faced executives can be quite intimidating...</b><br>（面對一排表情嚴肅的高階主管面試，即使最有自信的求職者也會感到相當有壓力。）<ul><li><b>考點：</b><b>intimidating</b>＝令人畏懼的、有壓迫感的。</li><li><b>線索：</b>stern-faced executives（面無表情的主管）＋even the most confident（連最有自信的人）→ 令人畏懼。</li><li><b>其他選項：</b>intimate 親密的；intelligent 聰明的；intellectual 智識的（皆以 int- 開頭的干擾項）。</li></ul><b>撇步</b><ul><li>「令人害怕」→ intimidating；「感到害怕」→ intimidated。</li></ul></div>"
+   },
+   {
+      "title": "Teenagers sometimes act in a rebellious way simply in ______ of their parents' expectations.",
+      "options": [
+         {
+            "text": "finance",
+            "isCorrect": false
+         },
+         {
+            "text": "defense",
+            "isCorrect": false
+         },
+         {
+            "text": "defiance",
+            "isCorrect": true
+         },
+         {
+            "text": "definition",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>43. Teenagers sometimes act in a rebellious way simply in defiance of their parents' expectations.</b><br>（青少年有時會以叛逆的方式行事，單純是為了違抗父母的期待。）<ul><li><b>考點：</b><b>in defiance of</b>＝違抗、藐視。</li><li><b>線索：</b>rebellious（叛逆的）→ 違抗。</li><li><b>其他選項：</b>finance 財務；defense 防禦（in defense of 為…辯護）；definition 定義。</li></ul><b>撇步</b><ul><li><b>in defiance of（違抗）</b>與 in defense of（辯護）一字之差，靠 rebellious 判斷。</li></ul></div>"
+   },
+   {
+      "title": "Due to a ______ of materials, the construction of the new building has to be delayed.",
+      "options": [
+         {
+            "text": "shortage",
+            "isCorrect": true
+         },
+         {
+            "text": "storage",
+            "isCorrect": false
+         },
+         {
+            "text": "surplus",
+            "isCorrect": false
+         },
+         {
+            "text": "supplement",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>44. Due to a shortage of materials, the construction of the new building has to be delayed.</b><br>（由於材料短缺，新大樓的工程必須延期。）<ul><li><b>考點：</b><b>shortage</b>＝短缺（a shortage of）。</li><li><b>線索：</b>has to be delayed（必須延期）→ 負面原因 → 短缺。</li><li><b>其他選項：</b>storage 儲存；surplus 過剩（反義）；supplement 補充品。</li></ul><b>撇步</b><ul><li>「缺料、缺工、缺錢」→ <b>a shortage of</b>；過剩才是 surplus。</li></ul></div>"
+   },
+   {
+      "title": "Instead of avoiding conversation, Lisa and Daniel are willing to have an honest, ______ talk about the crisis in their marriage.",
+      "options": [
+         {
+            "text": "candid",
+            "isCorrect": true
+         },
+         {
+            "text": "finite",
+            "isCorrect": false
+         },
+         {
+            "text": "timid",
+            "isCorrect": false
+         },
+         {
+            "text": "static",
+            "isCorrect": false
+         }
+      ],
+      "hint": "<div><b>45. ...are willing to have an honest, candid talk about the crisis in their marriage.</b><br>（Lisa 與 Daniel 不迴避對話，願意就婚姻危機進行誠實而坦率的談話。）<ul><li><b>考點：</b><b>candid</b>＝坦率的、直言不諱的。</li><li><b>線索：</b>honest（誠實的）＋and（並列）→ 意思相近的形容詞。</li><li><b>其他選項：</b>finite 有限的；timid 膽怯的；static 靜止的。</li></ul><b>撇步</b><ul><li>and 前後需同義：honest → <b>candid</b>。</li></ul></div>"
+   },
+   {
+      "title": "<div> The Saharan regions of Morocco are home to the Berbers, an ethnic group native to North Africa. Madfouna—a stuffed flatbread prepared by using a handful of staple ingredients—is traditionally baked in a fire pit in the sand or a mud oven, and has long served as a wholesome meal for many Berber families. Once baked, the bread so closely resembles a pizza that it is locally nicknamed \"the Berber pizza.\"<br><br>Using an ancient Saharan bread recipe incorporating flour, yeast, salt, olive oil, and water, the dough is kneaded and then rolled into a round shape before being stretched over fillings—including beef, eggs, nuts, onions, and garlic, and herbs and spices such as cumin, paprika, turmeric, ginger, and parsley—and pinched closed. Every family has their own version of madfouna. Some use more basic ingredients such as eggs, tomatoes, and sunflower or poppy seeds, while others add almonds, cashews, olives, lamb, chicken, minced beef, or slices of cooked steak. The options are virtually endless.<br><br>Whichever ingredients make up the filling, one thing is agreed upon across the region: the authentic methods of cooking madfouna in desert sands or using a mud oven undoubtedly lead to the most delicious version, complete with an unrivaled smoky taste that a modern, conventional oven cannot replicate.<br><br>Today, madfouna can mostly be found in small Berber pizza takeaway joints in Rissani, a sleepy Saharan town famed for the dish. In Rissani, a slightly faster pace of life than in the desert leads to a greater demand for fast food. Tucked within the narrow streets of the market and conveniently placed near the taxi stands lie small takeaway <b>joints</b> with \"pizza\" symbols to mark where you can order a takeaway madfouna, the primary dish on the menu.<br><br>It's not uncommon for these places to get so busy that people queue for more than an hour as the chefs rotate the orders in the large fire ovens. Each madfouna is so particular to each individual's tastes that locals often bring their own fillings—sourced from trusted butchers or prepared at home by family members—which they ask the chefs to bake into their orders. </div>",
+      "options": [],
+      "hint": "",
+      "subItems": [
+         {
+            "title": "46. Which of the following is the best title for the passage?",
+            "options": [
+               {
+                  "text": "Madfouna, the Berber Pizza",
+                  "isCorrect": true
+               },
+               {
+                  "text": "The Lost Culture of the Sahara Desert",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Food History of North Africa",
+                  "isCorrect": false
+               },
+               {
+                  "text": "The Globalization of Pizza",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ Madfouna, the Berber Pizza.</b><br>（本文最適合的標題？→ 馬德芙納：柏柏人的披薩。）<ul><li><b>主旨：</b>全文從頭到尾都在介紹 madfouna——食材、作法、傳統烘烤方式、在 Rissani 的販售情形，並以「the Berber pizza」貫串。</li><li><b>其他選項：</b>(B)(C)範圍過大；(D)文中未談披薩的全球化，只是拿披薩作比喻。</li></ul><b>撇步</b><ul><li>標題要能涵蓋<b>全文唯一的主角</b>：madfouna。</li></ul></div>"
+         },
+         {
+            "title": "47. According to the passage, which of the following statements about madfouna is true?",
+            "options": [
+               {
+                  "text": "The Berbers took the idea of the Italian pizza and modified it to local tastes.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Traditional madfouna has beef, chicken, eggs, and nuts have lately been used as healthier options.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "The best-tasting madfouna has a smoky flavor, but you can only get that from a fire pit in the sand or a mud oven.",
+                  "isCorrect": true
+               },
+               {
+                  "text": "In Rissani, communal ovens are provided for customers to bake their madfouna with their own fillings.",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ The best-tasting madfouna has a smoky flavor, but you can only get that from a fire pit in the sand or a mud oven.</b><br>（最好吃的 madfouna 帶有煙燻風味，而這種風味只能靠沙中火坑或土窯做出來。）<ul><li><b>定位：</b>第三段「the authentic methods of cooking madfouna in desert sands or using a mud oven undoubtedly lead to the <b>most delicious version</b>, complete with an <b>unrivaled smoky taste</b> that a modern, conventional oven <b>cannot replicate</b>.」</li><li><b>其他選項：</b>(A)文中說它是古老撒哈拉食譜，非源自義大利披薩；(B)句子結構錯亂，且文中未說這些是「較健康的選項」；(D)文中是店家代客烘烤，非提供公共烤爐。</li></ul><b>撇步</b><ul><li>細節題緊扣「cannot replicate」＝只能靠傳統火坑／土窯。</li></ul></div>"
+         },
+         {
+            "title": "48. According to the passage, which of the following statements about the Berbers is NOT true?",
+            "options": [
+               {
+                  "text": "The Berbers live in the Sahara Desert within the borders of Morocco.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Baking in fire pits in the sand and in mud ovens are traditional Berber cooking methods.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Berber cuisine features bread, meat, olive oil, nuts, herbs and spices.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Many Berbers have left their homes and are now selling madfouna in Rissani.",
+                  "isCorrect": true
+               }
+            ],
+            "hint": "<div><b>→ Many Berbers have left their homes and are now selling madfouna in Rissani.</b><br>（下列關於柏柏人的敘述何者<b>不</b>為真？→ 許多柏柏人已離開家鄉、到 Rissani 賣 madfouna。）<ul><li><b>定位：</b>第四段只說 Rissani 有「small Berber pizza takeaway joints」，<b>未</b>提及柏柏人遷移出沙漠去賣餅。</li><li><b>其他選項：</b>(A)第一段「Saharan regions of Morocco are home to the Berbers」；(B)第一段火坑／土窯；(C)第二段食材清單，皆為真。</li></ul><b>撇步</b><ul><li>否定題：把文中「有寫的」劃掉，剩下那個就是答案。</li></ul></div>"
+         },
+         {
+            "title": "49. According to the passage, what does the word \"joints\" mean?",
+            "options": [
+               {
+                  "text": "Places that sell food and drinks at low prices.",
+                  "isCorrect": true
+               },
+               {
+                  "text": "Large cuts of meat.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Special cooking methods of the Northern Sahara.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "Food delivery services.",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ Places that sell food and drinks at low prices.</b><br>（文中的 joints 是什麼意思？→ 賣平價飲食的地方。）<ul><li><b>定位：</b>第四段「small Berber pizza takeaway <b>joints</b>」——joint 在此為口語用法，指「小店、餐館」。</li><li><b>其他選項：</b>大塊肉、烹調方式、外送服務均不符上下文（後面說「order a takeaway madfouna」）。</li></ul><b>撇步</b><ul><li><b>joint</b> 的口語義：便宜的小餐館、酒吧（如 a burger joint）。</li></ul></div>"
+         },
+         {
+            "title": "50. Where would this passage most likely appear?",
+            "options": [
+               {
+                  "text": "A travel guide.",
+                  "isCorrect": true
+               },
+               {
+                  "text": "A geography textbook.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "An archaeology study.",
+                  "isCorrect": false
+               },
+               {
+                  "text": "A hotel guide.",
+                  "isCorrect": false
+               }
+            ],
+            "hint": "<div><b>→ A travel guide.</b><br>（本文最可能出現在哪裡？→ 旅遊指南。）<ul><li><b>線索：</b>文中介紹地方美食、店家位置（「conveniently placed near the taxi stands」）、排隊多久、當地人如何點餐——都是旅遊指南的寫法。</li><li><b>其他選項：</b>地理教科書偏重地形氣候；考古研究偏重遺址；旅館指南只談住宿。</li></ul><b>撇步</b><ul><li>文體題看<b>寫作目的</b>：本文目的是讓讀者「去吃」。</li></ul></div>"
+         }
+      ]
+   }
+]
