@@ -17,13 +17,27 @@
 			box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
 			margin-bottom: 8px;
 		}
+		.nav {
+			position: sticky;
+			top: 0;
+			background: #fff;
+			padding: 12px;
+			box-shadow: 0 2px 6px rgba(0,0,0,.1);
+		}
+		.nav a { margin-right: 16px; color: #1677ff; text-decoration: none; }
+		.nav a:hover { text-decoration: underline; }
 	</style>
 </head>
 
 <body>
 	<div class="container mt-4">
+		<nav class="nav">
+			<a href="#part500">處分確定案件之執行與變價程序</a>
+			<a href="#part530">沒入貨物之購回制度</a>
+		</nav>
 		<h1>執行總整理</h1>
-		<div class="my-card">
+		<h3>處分確定案件之執行與變價程序</h3>
+		<article class="my-card" id="part500">
 			<div>
 				<b>執行前提：處分「確定」，通知後30日內未繳納</b>
 				<ul>
@@ -124,10 +138,11 @@
 					</li>
 				</ul>
 			</div>
-		</div>
-		<div class="my-card">
-			<h3>沒入貨物之購回制度</h3>
+		</article>
+		<h3>沒入貨物之購回制度</h3>
+		<article class="my-card" id="part530">
 			<div>
+				簡單說：
 				<ul>
 					<li>
 						沒收確定後，受處分人可繳稅後按核定價格買回貨物。
@@ -227,7 +242,7 @@
 					</tr>
 				</table>
 			</div>
-		</div>
+		</article>
 		
 		
 	</div>

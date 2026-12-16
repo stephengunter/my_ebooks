@@ -17,14 +17,32 @@
 			box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
 			margin-bottom: 8px;
 		}
+		.nav {
+			position: sticky;
+			top: 0;
+			background: #fff;
+			padding: 12px;
+			box-shadow: 0 2px 6px rgba(0,0,0,.1);
+		}
+		.nav a { margin-right: 16px; color: #1677ff; text-decoration: none; }
+		.nav a:hover { text-decoration: underline; }
 	</style>
 </head>
 
 <body>
 	<div class="container mt-4">
+		<nav class="nav">
+			<a href="#part0">私運/虛報/逃避管制</a>
+			<a href="#part360">私運/協助私運</a>
+			<a href="#part370">虛報/申報不實</a>
+			<a href="#part461">視同私運、虛報</a>
+			<a href="#part463">共通原則</a>
+			<a href="#part465">運輸工具違規</a>
+			<a href="#part467">其他違規與補稅加重</a>
+		</nav>
 		<h1>罰則總整理</h1>
 		<h3>私運/虛報/逃避管制</h3>
-		<div class="my-card">
+		<article class="my-card" id="part0">
 			<div>
 				<ul>
 					<li>
@@ -37,7 +55,17 @@
 								涉及「逃避管制」者，視同私運處罰（最重）
 							</li>
 							<li>
-								不涉及逃避管制者，「得」沒入其貨物
+								不涉及逃避管制者：
+								<ul>
+									<li>
+										進口：處所漏進口稅額5倍以下罰鍰，或沒入或併沒入其貨物。
+									</li>
+									<li>
+										出口：處300萬元以下罰鍰，並得沒入其貨物。
+									</li>	
+
+								</ul>
+								
 							</li>
 						</ul>
 					</li>
@@ -421,9 +449,9 @@
 					</div>
 				</div>
 			</div>
-		</div>
+		</article>
 		<h3>私運/協助私運</h3>
-		<div class="my-card">
+		<article class="my-card" id="part360">
 			<div>
 				
 				<b>私運貨物進/出口或經營私運貨物者：處貨價三倍以下之罰鍰，貨物沒入</b>
@@ -468,9 +496,9 @@
 					</li>
 				</ul>
 			</div>
-		</div>
+		</article>
 		<h3>虛報/申報不實</h3>
-		<div class="my-card">
+		<article class="my-card" id="part370">
 			<div>
 				<b>報運貨物進/出口而有下列情事之一者，得視情節輕重處罰：</b>
 				<ol>
@@ -503,10 +531,70 @@
 						「原料沖退稅」外銷出口：處「溢沖退稅額」五倍以下罰鍰，並得沒入其貨物
 					</li>
 				</ul>
+				<b>財政部訂定之「緝私案件裁罰金額或倍數參考表」</b>
+				<ul>
+					<li>
+						「符合條件」指
+						<ol>
+							<li>
+								於裁罰處分「核定前」已補繳稅款或同意以足額保證金抵繳。
+							</li>
+							<li>
+								貨物於放行前申請退運出口經核准或以書面聲明放棄。
+							</li>
+						</ol>
+					</li>
+				</ul>
+				<table class="table table-bordered table-striped table-md">
+					<tr class="text-center">
+						<th style="width: 30%;">
+							所漏進口稅額
+						</th>
+						<th style="width: 35%;">
+							原則裁罰倍數
+						</th>
+						<th >
+							符合補稅/退運等條件時
+						</th>
+					</tr>
+					<tr class="text-center">
+						<th>
+							逾新臺幣50萬元
+						</th>
+						<th>
+							3倍
+						</th>
+						<th>
+							2.5倍
+						</th>
+					</tr>
+					<tr class="text-center">
+						<th>
+							逾10萬元至50萬元
+						</th>
+						<th>
+							2.5倍
+						</th>
+						<th>
+							2倍
+						</th>
+					</tr>
+					<tr class="text-center">
+						<th>
+							10萬元以下
+						</th>
+						<th>
+							2倍
+						</th>
+						<th>
+							1.5倍
+						</th>
+					</tr>
+				</table>
 			</div>
-		</div>
+		</article>
 		<h3>視同私運、虛報</h3>
-		<div class="my-card">
+		<article class="my-card" id="part461">
 			<div class="my-card">
 				<h5>所載貨物與艙單不符</h5>
 				<b>1.運輸工具所載貨物，未列入艙單或載貨清單，且未能提出貨物運送契約者</b>
@@ -693,9 +781,9 @@
 				</ul>
 			</div>
 
-		</div>
+		</article>
 		<h3>共通原則</h3>
-		<div class="my-card">
+		<article class="my-card" id="part463">
 			<div class="my-card">
 				<h5>追徵稅款與處罰時效</h5>
 				<b>違反本條例者，除依規定處罰外，仍應追徵所漏或沖退稅款</b>
@@ -962,9 +1050,9 @@
 				<b>3.處理費用之追繳，應於五年內為之</b>
 			</div>
 			
-		</div>
+		</article>
 		<h3>運輸工具違規</h3>
-		<div class="my-card">
+		<article class="my-card" id="part465">
 			<table class="table table-bordered table-striped table-md">
 				<tr>
 					<td class="text-center">
@@ -1189,9 +1277,9 @@
 					</td>
 				</tr>
 			</table>
-		</div>
+		</article>
 		<h3>其他違規與補稅加重</h3>
-		<div class="my-card">
+		<article class="my-card" id="part467">
 			<table class="table table-bordered table-striped table-md">
 				<tr>
 					<td class="text-center">
@@ -1353,7 +1441,7 @@
 					</td>
 				</tr>
 			</table>
-		</div>
+		</article>
 	</div>
 
 	<!-- Bootstrap 5 JS -->
