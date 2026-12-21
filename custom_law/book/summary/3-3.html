@@ -3,7 +3,7 @@
 
 <head>
 	<meta charset="UTF-8">
-	<title>關稅法規 3-3 退稅總整理</title>
+	<title>關稅法規 3-3 退稅</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 
 	<!-- Bootstrap 5 CSS -->
@@ -17,14 +17,37 @@
 			box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
 			margin-bottom: 8px;
 		}
+		.nav {
+			position: sticky;
+			top: 0;
+			background: #fff;
+			padding: 12px;
+			box-shadow: 0 2px 6px rgba(0,0,0,.1);
+		}
+		.nav a { margin-right: 16px; color: #1677ff; text-decoration: none; }
+		.nav a:hover { text-decoration: underline; }
 	</style>
 </head>
 
 <body>
 	<div class="container mt-4">
-		<h1>退稅總整理</h1>
+		
+		<div class="row">
+			<div class="col">
+				<h1>退稅</h1>
+			</div>
+			<div class="col">
+				<a href="../index.html">回首頁</a>
+			</div>
+		</div>
+		<nav class="nav">
+			<a href="#part630">外銷品進口原料關稅之沖退稅制度</a>
+			<a href="#part640">已繳關稅貨物之退稅事由</a>
+			<a href="#part650">短溢徵退之補繳與退還及其利息與滯納金</a>
+			<a href="#part660">應退稅款之抵繳欠稅</a>
+		</nav>
 		<h3>外銷品進口原料關稅之沖退稅制度</h3>
-		<div class="my-card">
+		<article class="my-card" id="part630">
 			
 			<div>
 				<ul>
@@ -92,9 +115,9 @@
 					</li>
 				</ul>
 			</div>
-		</div>
+		</article>
 		<h3>已繳關稅貨物之退稅事由</h3>
-		<div class="my-card">
+		<article class="my-card" id="part640">
 			
 			<div>
 				<ul>
@@ -260,9 +283,9 @@
 					</tr>
 				</table>
 			</div>
-		</div>
+		</article>
 		<h3>短溢徵退之補繳與退還及其利息與滯納金</h3>
-		<div class="my-card">
+		<article class="my-card" id="part650">
 			
 			<div>
 				<ul>
@@ -370,9 +393,9 @@
 					</li>
 				</ul>
 			</div>
-		</div>
+		</article>
 		<h3>應退稅款之抵繳欠稅</h3>
-		<div class="my-card">
+		<article class="my-card" id="part660">
 			
 			<div>
 				<ul>
@@ -415,7 +438,7 @@
 					</li>
 				</ul>
 			</div>
-		</div>
+		</article>
 	</div>
 
 	<!-- Bootstrap 5 JS -->

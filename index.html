@@ -1,23 +1,86 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-TW">
 
 <head>
 	<meta charset="UTF-8">
-	<title>Hello</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>電子書列表</title>
 
 	<!-- Bootstrap 5 CSS -->
-	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+	<style>
+		.page-card {
+			transition: transform 0.2s;
+		}
+
+		.page-card:hover {
+			transform: translateY(-5px);
+		}
+	</style>
 </head>
 
 <body>
-	<div class="container mt-4">
-		<h1>Hello World</h1>
-		<a href="custom_law/1.html">前往 Page 1</a>
+	<div id="app" class="container mt-5">
+		<h1 class="text-center mb-4">電子書列表</h1>
+
+		<!-- 顯示 pages 陣列內容 -->
+		<div class="row">
+			<div v-for="(page, index) in pages" :key="index" class="col-md-4 mb-3">
+				<div class="card page-card">
+					<div class="card-body">
+						<a :href="page.url" style="font-size: 1.5rem;" v-text="page.title">前往頁面</a>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- 顯示原始資料（除錯用） -->
+		<div class="mt-4">
+			<h3>Pages 陣列內容：</h3>
+			<pre class="bg-light p-3 rounded">{{ pages }}</pre>
+		</div>
 	</div>
 
+	<!-- Vue.js 3 -->
+	<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
 	<!-- Bootstrap 5 JS -->
-	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+	<script>
+		const { createApp } = Vue;
+
+		createApp({
+			data() {
+				return {
+					// 這裡是你的 pages 陣列
+					pages: [
+						{
+							title: '關稅法規',
+							url: 'custom_law/book/index.html'
+						},
+						{
+							title: '英文',
+							url: 'folder1/page1.html'
+						},
+						{
+							title: '民事訴訟法',
+							url: 'folder2/page2.html'
+						},
+						{
+							title: '強制執行法',
+							url: 'folder1/blog.html'
+						},
+						{
+							title: '行政法',
+							url: 'folder2/faq.html'
+						}
+					]
+				}
+			}
+		}).mount('#app');
+	</script>
 </body>
 
 </html>

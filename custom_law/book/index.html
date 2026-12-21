@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>關稅法規</title>
+
+	<!-- Bootstrap 5 CSS -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+	<style>
+		body {
+			font-family: 'Microsoft JhengHei', Arial, sans-serif;
+			background-color: #f8f9fa;
+		}
+
+		.book-container {
+			max-width: 800px;
+			margin: 40px auto;
+			background: white;
+			padding: 30px;
+			border-radius: 10px;
+			box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+		}
+
+		.book-title {
+			text-align: center;
+			color: #2c3e50;
+			margin-bottom: 30px;
+			padding-bottom: 15px;
+			border-bottom: 2px solid #3498db;
+		}
+
+		/* 樹狀列表樣式 */
+		.tree-list {
+			list-style: none;
+			padding-left: 0;
+		}
+
+		.tree-item {
+			margin: 5px 0;
+		}
+
+		.tree-link {
+			display: block;
+			padding: 8px 12px;
+			text-decoration: none;
+			color: #34495e;
+			border-radius: 5px;
+			transition: all 0.2s;
+			border-left: 3px solid transparent;
+		}
+
+		.tree-link:hover {
+			background-color: #e8f4fd;
+			color: #2980b9;
+			border-left-color: #2980b9;
+		}
+
+		/* 子層級縮排 */
+		.sub-pages {
+			list-style: none;
+			padding-left: 25px;
+			margin-top: 5px;
+			border-left: 1px dashed #bdc3c7;
+		}
+
+		.chapter-icon {
+			margin-right: 8px;
+			color: #7f8c8d;
+		}
+
+		.has-children>.tree-link {
+			font-weight: 600;
+			color: #2c3e50;
+		}
+		.nav {
+			position: sticky;
+			top: 0;
+			background: #fff;
+			padding: 1.2rem;
+			box-shadow: 0 2px 6px rgba(0,0,0,.1);
+		}
+		.nav a { margin-right: 16px; color: #1677ff; text-decoration: none; font-size: 1.2rem; }
+		.nav a:hover { text-decoration: underline; }
+	</style>
+</head>
+
+<body>
+	<div id="app">
+		<div class="book-container">
+			<div class="row">
+				<div class="col">
+					<a style="text-align: center;" href="../../index.html">回首頁</a>
+				</div>
+			</div>
+			<h1 class="book-title">📚 關稅法規</h1>
+
+			<!-- 根層級列表 -->
+			<ul class="tree-list">
+				<tree-node v-for="(page, index) in pages" :key="index" :page="page">
+				</tree-node>
+			</ul>
+			<h1 class="book-title">題目</h1>
+			<nav class="nav">
+				<a v-for="(year, index) in years" :key="index" :href="`questions/${year}.html`" v-text="year"></a>
+				
+			</nav>
+		</div>
+	</div>
+
+	<!-- Vue.js 3 -->
+	<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+	<!-- Bootstrap JS -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+	<script>
+		const { createApp } = Vue;
+
+		// 定義遞迴元件：TreeNode
+		const TreeNode = {
+			name: 'TreeNode', // 必須要有 name 才能遞迴呼叫自己
+			props: ['page'],
+			template: `
+                <li class="tree-item" :class="{ 'has-children': hasSubPages }">
+                    <!-- 連結部分 -->
+                    <a :href="page.url" class="tree-link">
+                        <span class="chapter-icon">📄</span>
+                        {{ page.title }}
+                    </a>
+                    
+                    <!-- 如果有 sub_pages，則遞迴渲染 -->
+                    <ul v-if="hasSubPages" class="sub-pages">
+                        <tree-node 
+                            v-for="(subPage, subIndex) in page.sub_pages" 
+                            :key="subIndex" 
+                            :page="subPage">
+                        </tree-node>
+                    </ul>
+                </li>
+            `,
+			computed: {
+				hasSubPages() {
+					return this.page.sub_pages && this.page.sub_pages.length > 0;
+				}
+			}
+		};
+
+		createApp({
+			components: {
+				TreeNode
+			},
+			beforeMount() {
+				for (let i = 115; i >= 95; i--) {
+					this.years.push(i);
+				}
+			},
+			data() {
+				return {
+					years: [],
+					// 巢狀結構的 pages 陣列
+					pages: [
+						{
+							title: '導讀：基本概念',
+							url: 'summary/0.html',
+							sub_pages: [
+								
+							]
+						},
+						{
+							title: '第一章：總則',
+							url: 'summary/1.html',
+							sub_pages: [
+								
+							]
+						},
+						{
+							title: '第二章：通關程序',
+							url: '',
+							sub_pages: [
+								{
+									title: '第一節：報關及查驗',
+									url: 'summary/2-1.html',
+									sub_pages: []
+								},
+								{
+									title: '第二節：完稅價格',
+									url: 'summary/2-2.html',
+									sub_pages: []
+								},
+								{
+									title: '第三節：納稅期限與行政救濟',
+									url: 'summary/2-3.html',
+									sub_pages: []
+								}
+							]
+						},
+						{
+							title: '第三章：稅款之優待',
+							url: '',
+							sub_pages: [
+								{
+									title: '第一節：免稅',
+									url: 'summary/3-1.html',
+									sub_pages: []
+								},
+								{
+									title: '第二節：保稅',
+									url: 'summary/3-2.html',
+									sub_pages: []
+								},
+								{
+									title: '第三節：退稅',
+									url: 'summary/3-3.html',
+									sub_pages: []
+								}
+							]
+						},
+						{
+							title: '第四章：特別關稅',
+							url: 'summary/4.html',
+							sub_pages: []
+						},
+						{
+							title: '第五章：罰則',
+							url: 'summary/5.html',
+							sub_pages: []
+						},
+						{
+							title: '第六章：執行',
+							url: 'summary/6.html',
+							sub_pages: []
+						},
+						{
+							title: '附一：海關緝私條例',
+							url: '',
+							sub_pages: [
+								{
+									title: '1 總則',
+									url: '../a_s/book/summary/1.html',
+									sub_pages: []
+								},
+								{
+									title: '2 查緝',
+									url: '../a_s/book/summary/2.html',
+									sub_pages: []
+								},
+								{
+									title: '3 扣押',
+									url: '../a_s/book/summary/3.html',
+									sub_pages: []
+								},
+								{
+									title: '4 罰則',
+									url: '../a_s/book/summary/4.html',
+									sub_pages: []
+								},
+								{
+									title: '5 處分程序',
+									url: '../a_s/book/summary/5.html',
+									sub_pages: []
+								},
+								{
+									title: '6 執行',
+									url: '../a_s/book/summary/6.html',
+									sub_pages: []
+								},
+							]
+						},
+					]
+				}
+			}
+		}).mount('#app');
+	</script>
+</body>
+
+</html>

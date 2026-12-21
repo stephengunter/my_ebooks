@@ -3,7 +3,7 @@
 
 <head>
 	<meta charset="UTF-8">
-	<title>海關緝私條例 扣押總整理</title>
+	<title>海關緝私條例 扣押</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 
 	<!-- Bootstrap 5 CSS -->
@@ -17,14 +17,38 @@
 			box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
 			margin-bottom: 8px;
 		}
+		.nav {
+			position: sticky;
+			top: 0;
+			background: #fff;
+			padding: 12px;
+			box-shadow: 0 2px 6px rgba(0,0,0,.1);
+		}
+		.nav a { margin-right: 16px; color: #1677ff; text-decoration: none; }
+		.nav a:hover { text-decoration: underline; }
 	</style>
 </head>
 
 <body>
 	<div class="container mt-4">
-		<h1>扣押總整理</h1>
+		<div class="row">
+			<div class="col">
+				<h1>海關緝私條例 扣押</h1>
+			</div>
+			<div class="col">
+				<a href="../../../book/index.html">回首頁</a>
+			</div>
+		</div>
+		<nav class="nav">
+			<a href="#part170">扣押法律授權</a>
+			<a href="#part180">運輸工具沒收前扣押</a>
+			<a href="#part190">扣押物之保管</a>
+			<a href="#part200">不能保管之先行處置</a>
+			<a href="#part210">擔保後撤銷扣押</a>
+			<a href="#part220">扣押正當程序與封緘</a>
+		</nav>
 		<h3>扣押法律授權</h3>
-		<div class="my-card">
+		<article class="my-card" id="part170">
 			<div>
 				
 				<b>海關查獲貨物，認涉及私運、虛報者，應予扣押</b>
@@ -49,9 +73,9 @@
 					</li>
 				</ul>	
 			</div>
-		</div>
+		</article>
 		<h3>運輸工具沒收前扣押</h3>
-		<div class="my-card">
+		<article class="my-card" id="part180">
 			<div>
 				
 				<b>違反本條例而「應沒收、得沒收」之運輸工具，得予以扣押</b>
@@ -67,9 +91,9 @@
 					</li>
 				</ul>	
 			</div>
-		</div>
+		</article>
 		<h3>扣押物之保管</h3>
-		<div class="my-card">	
+		<article class="my-card" id="part190">	
 			<div>
 				
 				<b>保管標的：扣押之貨物或運輸工具</b>
@@ -111,9 +135,9 @@
 					</li>
 				</ul>
 			</div>
-		</div>
+		</article>
 		<h3>不能保管之先行處置</h3>
-		<div class="my-card">
+		<article class="my-card" id="part200">
 			<div>
 				
 				<b>前提：扣押物「不能保管」</b>
@@ -167,9 +191,9 @@
 					</li>
 				</ul>
 			</div>
-		</div>
+		</article>
 		<h3>擔保後撤銷扣押</h3>
-		<div class="my-card">
+		<article class="my-card" id="part210">
 			<div>
 				
 				<b>適用客體：經海關扣押之貨物或運輸工具</b>
@@ -207,9 +231,9 @@
 					</li>
 				</ul>
 			</div>
-		</div>
+		</article>
 		<h3>扣押正當程序與封緘</h3>
-		<div class="my-card">
+		<article class="my-card" id="part220">
 			<div>
 				
 				<b>扣押準用「搜索時間限制」與「筆錄製作」規定</b>
@@ -243,7 +267,7 @@
 					</li>
 				</ul>
 			</div>
-		</div>
+		</article>
 		
 		
 	</div>
