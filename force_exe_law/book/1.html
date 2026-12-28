@@ -17,15 +17,66 @@
 			box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
 			margin-bottom: 8px;
 		}
+		.nav {
+			position: sticky;
+			top: 0;
+			background: #fff;
+			padding: 12px;
+			box-shadow: 0 2px 6px rgba(0,0,0,.1);
+		}
+		.nav a { margin-right: 16px; color: #1677ff; text-decoration: none; }
+		.nav a:hover { text-decoration: underline; }
 	</style>
 </head>
 
 <body>
 	<div class="container mt-4">
-		<h3>總覽</h3>
+		<div class="row">
+			<div class="col">
+				<h1>總則</h1>
+			</div>
+			<div class="col">
+				<a href="./index.html">回首頁</a>
+			</div>
+		</div>
+		<nav class="nav">
+			<a href="#part10">執行原則</a>
+			<a href="#part20">職務分工與授權</a>
+			<a href="#part40">執行名義</a>
+			<a href="#part43">執行效力擴張</a>
+			<a href="#part50">債權人聲請強制執行</a>
+			<a href="#part53">債務人死亡不停止執行</a>
+			<a href="#part55">「自助行為」與擬制執行聲請</a>
+			<a href="#part70">強制執行之管轄法院</a>
+			<a href="#part90">執行前「無庸傳訊當事人」之原則與例外</a>
+			<a href="#part100">延緩執行與變更執行期日</a>
+			<a href="#part110">不動產執行應登記</a>
+			<a href="#part113">執行前，先替債務人「登記所有」後，再執行</a>
+			<a href="#part120">聲請或聲明異議之程序救濟</a>
+			<a href="#part130">債務人異議之訴</a>
+			<a href="#part142">「執行效力擴張」異議之訴與許可之訴</a>
+			<a href="#part150">第三人異議之訴</a>
+			<a href="#part160">法院就異議之訴之指示與撤銷執行之諭知</a>
+			<a href="#part170">執行標的物非債務人所有之處理</a>
+			<a href="#part180">執行不停止原則與例外</a>
+			<a href="#part190">執行法院之職權調查與財產調查權限</a>
+			<a href="#part200">債務人報告財產義務與違反效果（含管收）</a>
+			<a href="#part210">拘提債務人之要件與程序</a>
+			<a href="#part212">拘提執行與拘票程式</a>
+			<a href="#part220">不履行之綜合強制處分</a>
+			<a href="#part222">管收之執行</a>
+			<a href="#part224">管收之禁止與停止事由</a>
+			<a href="#part226">管收之釋放事由</a>
+			<a href="#part240">管收期限與再行管收之限制</a>
+			<a href="#part250">管收不免除債務義務及管收對象之擴張</a>
+			<a href="#part252">擔保之替代方式與保證書之執行力</a>
+			<a href="#part270">執行無結果之處理與債權憑證之發給</a>
+			<a href="#part280">執行費用之負擔與預納</a>
+			<a href="#part282">債權人協力義務違反與執行聲請之駁回</a>
+		</nav>
 		<div>
 			<h3>執行原則</h3>
-			<div class="my-card">
+			<article	class="my-card" id="part10">
 				<b>公平合理、兼顧權益、適當方法、必要限度</b>
 				<ul>
 					<li>
@@ -49,9 +100,9 @@
 						</ul>
 					</li>
 				</ul>
-			</div>
+			</article>
 			<h3>職務分工與授權</h3>
-			<div class="my-card">
+			<article class="my-card" id="part20">
 				<b>法官/司法事務官命令、書記官督同執達員辦理</b>
 				<ul>
 					<li>
@@ -102,9 +153,9 @@
 						除了抓人關人以外，司法事務官幾乎什麼都能決定。
 					</li>
 				</ul>
-			</div>
+			</article>
 			<h3>執行名義</h3>
-			<div class="my-card">
+			<article class="my-card" id="part40">
 				<b>執行名義 = 強制執行的依據</b>
 				<br>
 				<b>本法承認的執行名義如下：</b>
@@ -252,9 +303,9 @@
 					</li>
 				</ul>
 
-			</div>
+			</article>
 			<h3>執行效力擴張</h3>
-			<div class="my-card">
+			<article class="my-card" id="part43">
 				<ul>
 					<li>
 						<b>執行效力擴張：讓執行名義的效力在特定情形下，可擴張到「當事人以外的人」</b>
@@ -440,9 +491,9 @@
 						以及在訴訟中被代表的那個實質利害關係人，避免他們藉人頭或移轉來躲債。
 					</li>
 				</ul>
-			</div>
+			</article>
 			<h3>債權人聲請強制執行</h3>
-			<div class="my-card">
+			<article class="my-card" id="part50">
 				<ul>
 					<li>
 						<b>債權人聲請強制執行，應以書狀提出於執行法院</b>
@@ -482,9 +533,9 @@
 					</li>
 				</ul>
 				
-			</div>
+			</article>
 			<h3>債務人死亡不停止執行</h3>
-			<div class="my-card">
+			<article class="my-card" id="part53">
 				<b>強制執行開始後，債務人死亡者：得續行強制執行</b>
 				<ul>
 					<li>
@@ -546,9 +597,9 @@
 					</li>
 				</ul>
  
-			</div>
+			</article>
 			<h3>「自助行為」與擬制執行聲請</h3>
-			<div class="my-card">
+			<article class="my-card" id="part55">
 				<b>自助行為：債權人依民法第151條，自行拘束債務人之自由或押收其財產，而聲請法院處理者</b>
 				<ul>
 					<li>
@@ -615,9 +666,9 @@
 					</li>
 				</ul>
  
-			</div>
+			</article>
 			<h3>強制執行之管轄法院</h3>
-			<div class="my-card">
+			<article class="my-card" id="part70">
 				<b>管轄法院：1.標的物所在地 2.應為執行行為地（債權人得擇一聲請）</b>
 				<ol>
 					<li>
@@ -671,9 +722,9 @@
 						法院跨區執行時可囑託他院代勞。
 					</li>
 				</ul>
-			</div>
+			</article>
 			<h3>執行前「無庸傳訊當事人」之原則與例外</h3>
-			<div class="my-card">
+			<article class="my-card" id="part90">
 				<b>開始強制執行前，無庸傳訊當事人</b>
 				<ul>
 					<li>
@@ -728,9 +779,9 @@
 					</li>
 				</ul>
 
-			</div>
+			</article>
 			<h3>延緩執行與變更執行期日</h3>
-			<div class="my-card">
+			<article class="my-card" id="part100">
 				<b>延緩執行：經債權人同意，一次最長延3個月，最多延兩次</b>
 				<ul>
 					<li>
@@ -777,9 +828,9 @@
 					</li>
 				</ul>
 
-			</div>
+			</article>
 			<h3>不動產執行應登記</h3>
-			<div class="my-card">
+			<article class="my-card" id="part110">
 				<b>強制執行不動產：法院應通知地政機關登記其事由</b>
 				<ul>
 					<li>
@@ -804,9 +855,9 @@
 						查封、拍賣不動產必須通知地政登記；法院可讓債權人自己去辦登記以加速。 
 					</li>
 				</ul>
-			</div>
+			</article>
 			<h3>執行前，先替債務人「登記所有」後，再執行</h3>
-			<div class="my-card">
+			<article class="my-card" id="part113">
 				<b>債務人已取得所有權而尚未登記者：法院得「依債權人之聲請」，通知地政機關登記「為債務人所有」後，再執行</b>
 				<ul>
 					<li>
@@ -878,9 +929,9 @@
 						債務人死亡續行執行時也準用，但不影響繼承人拋棄或限定繼承的權利。 
 					</li>
 				</ul>
-			</div>
+			</article>
 			<h3>聲請或聲明異議之程序救濟</h3>
-			<div class="my-card">
+			<article class="my-card" id="part120">
 				<b>得聲請/聲明異議人：當事人或利害關係人</b>
 				<br>
 				<b>適用範圍：對執行方法、程序不服</b>
@@ -1075,9 +1126,9 @@
 						</ul>
 					</li>  
 				</ul>
-			</div>
+			</article>
 			<h3>債務人異議之訴</h3>
-			<div class="my-card">
+			<article class="my-card" id="part130">
 				<b>「執行名義成立後」，如有「消滅/妨礙債權事由」：債務人得提起「異議之訴」</b>
 				<ul>
 					<li>
@@ -1220,9 +1271,9 @@
 						所有異議理由須一次提出，否則失權。
 					</li>
 				</ul>
-			</div>
+			</article>
 			<h3>「執行效力擴張」異議之訴與許可之訴</h3>
-			<div class="my-card">
+			<article class="my-card" id="part142">
 				<b>執行效力擴張：讓執行名義的效力在特定情形下，可擴張到「當事人以外的人」（第4條之2）</b>
 				<ul>
 					<li>
@@ -1379,9 +1430,9 @@
 						由法院實質判斷執行力是否及於該第三人。
 					</li>
 				</ul>
-			</div>
+			</article>
 			<h3>第三人異議之訴</h3>
-			<div class="my-card">
+			<article class="my-card" id="part150">
 				<b>第三人就「執行標的物」，有「足以排除強制執行」之權利者，得提起「異議之訴」</b>
 				<ul>
 					<li>
@@ -1472,9 +1523,9 @@
 						</ul>
 					</li>
 				</ul>
-			</div>
+			</article>
 			<h3>法院就異議之訴之指示與撤銷執行之諭知</h3>
-			<div class="my-card">
+			<article class="my-card" id="part160">
 				<b>債務人或第三人「得提起」異議之訴時</b>
 				<ul>
 					<li>
@@ -1544,9 +1595,9 @@
 						</ul>
 					</li>
 				</ul>
-			</div>
+			</article>
 			<h3>執行標的物非債務人所有之處理</h3>
-			<div class="my-card">
+			<article class="my-card" id="part170">
 				<b>債權人查報之財產，「非債務人所有」者，應命債權人「另行查報」</b>
 				<ul>
 					<li>
@@ -1613,9 +1664,9 @@
 					</li>
 				</ul>
 				 
-			</div>
+			</article>
 			<h3>執行不停止原則與例外</h3>
-			<div class="my-card">
+			<article class="my-card" id="part180">
 				<b>強制執行「程序開始後」，除法律另有規定外，「不停止執行」</b>
 				<ul>
 					<li>
@@ -1716,9 +1767,9 @@
 						但若提起異議之訴、再審等特定訴訟，並願供擔保，法院得裁定暫停執行。
 					</li>
 				</ul>
-			</div>
+			</article>
 			<h3>執行法院之職權調查與財產調查權限</h3>
-			<div class="my-card">
+			<article class="my-card" id="part190">
 				<b>法院認「有調查之必要」時，得「命債權人查報」或「依職權調查」之</b>
 				<ul>
 					<li>
@@ -1777,9 +1828,9 @@
 						</ul>
 					</li>
 				</ul>
-			</div>
+			</article>
 			<h3>債務人報告財產義務與違反效果（含管收）</h3>
-			<div class="my-card">
+			<article class="my-card" id="part200">
 				<h5>三階段漸進式處分</h5>
 				<b>適用情況：「財產不足抵償」或「不能發現債務人應交付之財產」時</b>
 				<ul>
@@ -1923,9 +1974,9 @@
 						</ul>
 					</li>
 				</ul>
-			</div>
+			</article>
 			<h3>拘提債務人之要件與程序</h3>
-			<div>
+			<article class="my-card" id="part210">
 				<b>債務人有下列情形之一，而「有強制其到場之必要」者，執行法院得「拘提」之：</b>
 				<ul>
 					<li>
@@ -2018,9 +2069,9 @@
 					</li>
 				</ul> 
  
-			</div>
+			</article>
 			<h3>拘提執行與拘票程式</h3>
-			<div class="my-card">
+			<article class="my-card" id="part212">
 				<b>拘提，由執達員執行</b>
 				<ul>
 					<li>
@@ -2087,9 +2138,9 @@
 						拘票上須載明被拘提人、案由、理由及應到時地。
 					</li>
 				</ul>
-			</div>
+			</article>
 			<h3>不履行之綜合強制處分</h3>
-			<div class="my-card">
+			<article class="my-card" id="part220">
 				<b>適用情況：「能履行義務而不履行」或「隱匿或處分財產」時</b>
 				<ul>
 					<li>
@@ -2246,9 +2297,9 @@
 						</ul>
 					</li>
 				</ul> 
-			</div>
+			</article>
 			<h3>管收之執行</h3>
-			<div class="my-card">
+			<article class="my-card" id="part222">
 				<b>管收，應用管收票</b>
 				<ul>
 					<li>
@@ -2304,9 +2355,9 @@
 						簽名：所長應親自簽名，以證明其確已驗收完畢。 
 					</li>
 				</ul> 
-			</div>
+			</article>
 			<h3>管收之禁止與停止事由</h3>
-			<div class="my-card">
+			<article class="my-card" id="part224">
 				<b>債務人有下列情形之一者，「不得管收」。其情形發生於管收後者，應「停止管收」</b>
 				<ul>
 					<li style="list-style: none;">
@@ -2348,9 +2399,9 @@
 					</ul> 
 
 				</div>
-			</div>
+			</article>
 			<h3>管收之釋放事由</h3>
-			<div class="my-card">
+			<article class="my-card" id="part226">
 				<b>債務人有下列情形之一者，「應即釋放」</b>
 				<ul>
 					<li style="list-style: none;">
@@ -2447,9 +2498,9 @@
 						</li>
 					</ul>  
 				</div>
-			</div>
+			</article>
 			<h3>管收期限與再行管收之限制</h3>
-			<div class="my-card">
+			<article class="my-card" id="part240">
 				<b>管收期限不得逾三個月</b>
 				<ul>
 					<li>
@@ -2529,9 +2580,9 @@
 					</li> 
 				</ul>   
 				
-			</div>
+			</article>
 			<h3>管收不免除債務義務及管收對象之擴張</h3>
-			<div class="my-card">
+			<article class="my-card" id="part250">
 				<b>債務人履行債務之義務，不因被管收而免除</b>
 				<ul>
 					<li>
@@ -2651,9 +2702,9 @@
 						</ul>
 					</li>
 				</ul>  
-			</div>
+			</article>
 			<h3>擔保之替代方式與保證書之執行力</h3>
-			<div class="my-card">
+			<article class="my-card" id="part252">
 				<b>擔保替代：保證人簽保證書</b>
 				<ul>
 					<li>
@@ -2724,9 +2775,9 @@
 						</ul>
 					</li>
 				</ul>  
-			</div>
+			</article>
 			<h3>執行無結果之處理與債權憑證之發給</h3>
-			<div class="my-card">
+			<article class="my-card" id="part270">
 				<div>
 					<b>適用情況：「無財產可執行」或「財產執行後不足清償」</b>
 					<ul>
@@ -2815,9 +2866,9 @@
 						</ul>
 					</li>
 				</ul>
-			</div>
+			</article>
 			<h3>執行費用之負擔與預納</h3>
-			<div class="my-card">
+			<article class="my-card" id="part280">
 				<b>強制執行之費用，以必要部分為限，「由債務人負擔」，並應與強制執行之債權「同時收取」</b>
 				<ul>
 					<li>
@@ -2884,9 +2935,9 @@
 						法院可命債權人先墊付執行費用，執行後優先返還。
 					</li>
 				</ul>
-			</div>
+			</article>
 			<h3>債權人協力義務違反與執行聲請之駁回</h3>
-			<div class="my-card">
+			<article class="my-card" id="part282">
 				<b>強制執行程序如有下列情形之一，致不能進行時</b>
 				<ul>
 					<li>
@@ -2996,7 +3047,7 @@
 						</ul>
 					</li>
 				</ul>
-			</div>
+			</article>
 		</div>
     
     
